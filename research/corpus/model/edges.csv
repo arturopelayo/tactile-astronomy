@@ -1,0 +1,372 @@
+id,subject,predicate,object,status,visibility,source_ids,note
+E-0001,TE,embodies,P-HUMAN,documented_intent,public,PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0002,TE,embodies,P-CODESIGN,documented_intent,public,PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0003,TE,embodies,P-UNIVERSAL,documented_intent,public,PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0004,TE,embodies,P-DISTRIBUTED,documented_intent,public,PUB-01;PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0005,TE,embodies,P-TEACHER,documented_intent,public,PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0006,TE,embodies,P-OPEN,documented_intent,public,PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0007,TE,embodies,P-IMPACT,documented_intent,public,PUB-05,"Original publicly documented positioning, not proof of impact."
+E-0008,TE,embodies,P-SCIENCE,design_principle,public,,Proposed relationship; implementation and validation not established.
+E-0009,TE,embodies,P-OFFLINE,design_principle,public,,Proposed relationship; implementation and validation not established.
+E-0010,TE,embodies,P-PRIVACY,design_principle,public,,Proposed relationship; implementation and validation not established.
+E-0011,TE,embodies,P-LEARNING,design_principle,public,,Proposed relationship; implementation and validation not established.
+E-0012,TE,contains,TA,documented_intent,public,PUB-01;PUB-05,Publicly positioned as MVP/flagship of broader initiative.
+E-0013,TE,contains,CAP-CAPTURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0014,TE,contains,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0015,TE,contains,CAP-TRANSFORM,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0016,TE,contains,CAP-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0017,TE,contains,CAP-NARRATION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0018,TE,contains,CAP-ID,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0019,TE,contains,CAP-AI,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0020,TE,contains,CAP-LOCAL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0021,TE,contains,CAP-LOCALISE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0022,TE,contains,CAP-ASSURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0023,TE,contains,CAP-COCREATE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0024,TE,contains,CAP-PACK,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0025,TE,contains,CAP-SUPPORT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0026,TE,contains,S-DMAAS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0027,TE,contains,S-REGISTRY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0028,TE,contains,S-HUB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0029,TE,contains,S-TEACHER,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0030,TE,contains,S-GLAM,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0031,TE,contains,S-HOME,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0032,TE,contains,S-EVAL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0033,TE,requires,REQ-RIGHTS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0034,TE,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0035,TE,requires,REQ-SAFETY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0036,TE,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0037,TE,requires,REQ-VERSION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0038,TE,requires,REQ-PRIVACY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0039,TE,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0040,TE,requires,REQ-CULTURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0041,TE,requires,REQ-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0042,TE,requires,REQ-OPS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0043,S-DMAAS,uses,CAP-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0044,S-DMAAS,uses,CAP-PACK,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0045,S-DMAAS,uses,CAP-SUPPORT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0046,S-REGISTRY,uses,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0047,S-REGISTRY,uses,CAP-CAPTURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0048,S-REGISTRY,uses,CAP-TRANSFORM,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0049,S-HUB,uses,CAP-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0050,S-HUB,uses,CAP-PACK,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0051,S-TEACHER,uses,CAP-SUPPORT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0052,S-TEACHER,uses,CAP-LOCALISE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0053,S-GLAM,uses,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0054,S-GLAM,uses,CAP-NARRATION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0055,S-HOME,uses,CAP-LOCAL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0056,S-EVAL,uses,CAP-ASSURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0057,S-DMAAS,deliveredAt,SITE-MAKER,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0058,S-TEACHER,deliveredAt,SITE-SCHOOL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0059,S-GLAM,deliveredAt,SITE-MUSEUM,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0060,S-HUB,deliveredAt,SITE-LIBRARY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0061,S-HOME,deliveredAt,SITE-HOME,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0062,CAP-ID,addresses,AN-ORIENT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0063,CAP-NARRATION,addresses,AN-CONTROL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0064,CAP-LOCALISE,addresses,AN-LANG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0065,CAP-LOCAL,addresses,AN-OFFLINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0066,CAP-COCREATE,addresses,AN-DEV,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0067,CAP-PACK,addresses,AN-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0068,CAP-TRANSFORM,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0069,CAP-FAB,requires,REQ-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0070,CAP-FAB,requires,REQ-SAFETY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0071,CAP-AI,requires,REQ-PRIVACY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0072,CAP-AI,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0073,CAP-CATALOG,requires,REQ-RIGHTS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0074,CAP-CATALOG,requires,REQ-VERSION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0075,CAP-LOCAL,requires,REQ-VERSION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0076,CAP-COCREATE,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0077,CAP-SUPPORT,requires,REQ-OPS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0078,S-EVAL,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0079,CAP-CATALOG,requires,REQ-CULTURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0080,TS,enables,CAP-NARRATION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0081,CAP-CAPTURE,enables,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0082,CAP-CATALOG,enables,S-REGISTRY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0083,CAP-TRANSFORM,enables,CAP-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0084,CAP-FAB,enables,S-DMAAS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0085,CAP-LOCAL,enables,S-HOME,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0086,CAP-LOCALISE,enables,S-TEACHER,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0087,CAP-ASSURE,enables,S-EVAL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0088,TA,contains,L-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0089,L-MOON,addresses,LO-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0090,L-MOON,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0091,L-MOON,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0092,L-MOON,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0093,TA,contains,L-PHASE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0094,L-PHASE,addresses,LO-PHASE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0095,L-PHASE,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0096,L-PHASE,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0097,L-PHASE,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0098,TA,contains,L-SCALE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0099,L-SCALE,addresses,LO-SCALE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0100,L-SCALE,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0101,L-SCALE,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0102,L-SCALE,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0103,TA,contains,L-GRAV,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0104,L-GRAV,addresses,LO-GRAV,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0105,L-GRAV,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0106,L-GRAV,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0107,L-GRAV,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0108,TA,contains,L-ORBIT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0109,L-ORBIT,addresses,LO-ORBIT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0110,L-ORBIT,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0111,L-ORBIT,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0112,L-ORBIT,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0113,TA,contains,L-CRAFT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0114,L-CRAFT,addresses,LO-CRAFT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0115,L-CRAFT,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0116,L-CRAFT,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0117,L-CRAFT,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0118,TA,contains,L-CMB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0119,L-CMB,addresses,LO-CMB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0120,L-CMB,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0121,L-CMB,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0122,L-CMB,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0123,TA,contains,L-MATARIKI,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0124,L-MATARIKI,addresses,LO-MATARIKI,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0125,L-MATARIKI,requires,REQ-BASELINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0126,L-MATARIKI,requires,REQ-CO,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0127,L-MATARIKI,requires,REQ-SOURCE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0128,L-MATARIKI,requires,REQ-CULTURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0129,REP-MOON,derivedFrom,SRC-LUNAR,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0130,REP-CMB,derivedFrom,SRC-CMB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0131,REP-CRAFT,derivedFrom,SRC-CRAFT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0132,REP-MATARIKI,derivedFrom,SRC-MATARIKI,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0133,REP-MOON,uses,TRANS-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0134,TRANS-MOON,produces,REP-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0135,REP-MOON,hasRights,RIGHTS-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0136,L-MOON,uses,REP-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0137,L-MOON,uses,OBJ-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0138,L-MOON,uses,PK-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0139,L-MOON,uses,READER,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0140,L-MOON,contains,ACT-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0141,L-MOON,hasAssessment,ASSESS-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0142,ACT-MOON,addresses,LO-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0143,ASSESS-MOON,assesses,LO-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0144,L-MOON,addresses,AN-ORIENT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0145,L-MOON,addresses,AN-OFFLINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0146,L-CMB,uses,REP-CMB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0147,L-CRAFT,uses,REP-CRAFT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0148,L-MATARIKI,uses,REP-MATARIKI,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0149,OBJ-MOON,uses,REP-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0150,OBJ-MOON,hasProfile,FP-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0151,FP-MOON,specifies,OBJ-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0152,PK-MOON,contains,CV-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0153,PK-MOON,binds,REP-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0154,PK-MOON,binds,OBJ-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0155,ID-MOON,binds,OBJ-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0156,ID-MOON,binds,PK-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0157,READER,uses,ID-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0158,READER,uses,PK-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0159,READER,requires,AN-CONTROL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0160,READER,requires,REQ-SAFETY,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0161,READER,requires,REQ-VERSION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0162,PK-MOON,requires,REQ-RIGHTS,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0163,PK-MOON,requires,REQ-VERSION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0164,CV-MOON,addresses,AN-LANG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0165,TEST-OFFLINE,assesses,AN-OFFLINE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0166,TEST-ID,assesses,REQ-VERSION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0167,TEST-LEARN,assesses,LO-MOON,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0168,TEST-FAB,assesses,REQ-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0169,D-OFFLINE,specifies,CAP-LOCAL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0170,O-01,requires,CAP-TRANSFORM,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0171,CAP-TRANSFORM,enables,O-01,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0172,O-02,requires,CAP-LOCAL,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0173,CAP-LOCAL,enables,O-02,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0174,O-03,requires,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0175,CAP-CATALOG,enables,O-03,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0176,O-04,requires,CAP-FAB,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0177,CAP-FAB,enables,O-04,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0178,O-05,requires,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0179,CAP-CATALOG,enables,O-05,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0180,O-06,requires,CAP-SUPPORT,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0181,CAP-SUPPORT,enables,O-06,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0182,O-07,requires,CAP-COCREATE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0183,CAP-COCREATE,enables,O-07,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0184,O-08,requires,CAP-COCREATE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0185,CAP-COCREATE,enables,O-08,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0186,O-09,requires,CAP-CATALOG,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0187,CAP-CATALOG,enables,O-09,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0188,O-10,requires,CAP-TRANSFORM,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0189,CAP-TRANSFORM,enables,O-10,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0190,O-11,requires,CAP-CAPTURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0191,CAP-CAPTURE,enables,O-11,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0192,O-12,requires,CAP-ID,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0193,CAP-ID,enables,O-12,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0194,O-13,requires,CAP-NARRATION,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0195,CAP-NARRATION,enables,O-13,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0196,O-14,requires,CAP-ASSURE,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0197,CAP-ASSURE,enables,O-14,proposed,public,,Proposed relationship; implementation and validation not established.
+E-0198,ORG-HTX,consideredFor,O-14,candidate,public,PUB-11;PUB-12,Candidate based on public project documentation; no contact or interest asserted.
+E-0199,C-P01,about,TE,documented_intent,public,PUB-01,Qualified assertion; read its status and scope.
+E-0200,C-P01,cites,PUB-01,documented_intent,public,PUB-01,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0201,C-P02,about,TE-MAHUKI,historical_report,public,PUB-01,Qualified assertion; read its status and scope.
+E-0202,C-P02,cites,PUB-01,historical_report,public,PUB-01,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0203,C-P03,about,TS,historical_report,public,PUB-02,Qualified assertion; read its status and scope.
+E-0204,C-P03,cites,PUB-02,historical_report,public,PUB-02,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0205,C-P04,about,TS,public_artifact,public,PUB-06,Qualified assertion; read its status and scope.
+E-0206,C-P04,cites,PUB-06,public_artifact,public,PUB-06,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0207,C-P05,about,HACKJAM,historical_report,public,PUB-03,Qualified assertion; read its status and scope.
+E-0208,C-P05,cites,PUB-03,historical_report,public,PUB-03,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0209,C-P06,about,PROT-2,historical_report,public,PUB-04,Qualified assertion; read its status and scope.
+E-0210,C-P06,cites,PUB-04,historical_report,public,PUB-04,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0211,C-P07,about,P-TEACHER,documented_intent,public,PUB-05,Qualified assertion; read its status and scope.
+E-0212,C-P07,cites,PUB-05,documented_intent,public,PUB-05,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0213,C-P08,about,ORG-HTX,public_artifact,public,PUB-11;PUB-12,Qualified assertion; read its status and scope.
+E-0214,C-P08,cites,PUB-11,public_artifact,public,PUB-11,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0215,C-P08,cites,PUB-12,public_artifact,public,PUB-12,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0216,C-P09,about,TS,historical_report,public,PUB-05,Qualified assertion; read its status and scope.
+E-0217,C-P09,cites,PUB-05,historical_report,public,PUB-05,Source supports or qualifies the stated assertion; not blanket endorsement.
+E-0341,C-P10,about,PR-BLE-2016,observed_artifact,public,PUB-18;PUB-19,Qualified assertion; read its status and scope.
+E-0342,C-P10,cites,PUB-18,observed_artifact,public,PUB-18,Source supports or qualifies exact statement; not blanket endorsement.
+E-0343,C-P10,cites,PUB-19,observed_artifact,public,PUB-19,Source supports or qualifies exact statement; not blanket endorsement.
+E-0344,C-P11,about,PR-BLE-2016,observed_artifact,public,PUB-19;PUB-20,Qualified assertion; read its status and scope.
+E-0345,C-P11,cites,PUB-19,observed_artifact,public,PUB-19,Source supports or qualifies exact statement; not blanket endorsement.
+E-0346,C-P11,cites,PUB-20,observed_artifact,public,PUB-20,Source supports or qualifies exact statement; not blanket endorsement.
+E-0347,C-P12,about,PR-BLE-2016,observed_artifact,public,PUB-06;PUB-18;PUB-21,Qualified assertion; read its status and scope.
+E-0348,C-P12,cites,PUB-06,observed_artifact,public,PUB-06,Source supports or qualifies exact statement; not blanket endorsement.
+E-0349,C-P12,cites,PUB-18,observed_artifact,public,PUB-18,Source supports or qualifies exact statement; not blanket endorsement.
+E-0350,C-P12,cites,PUB-21,observed_artifact,public,PUB-21,Source supports or qualifies exact statement; not blanket endorsement.
+E-0351,C-P13,about,PR-BLE-2016,public_artifact,public,PUB-22;PUB-21,Qualified assertion; read its status and scope.
+E-0352,C-P13,cites,PUB-22,public_artifact,public,PUB-22,Source supports or qualifies exact statement; not blanket endorsement.
+E-0353,C-P13,cites,PUB-21,public_artifact,public,PUB-21,Source supports or qualifies exact statement; not blanket endorsement.
+E-0354,C-P10,qualifies,C-P04,review_required,public,PUB-18;PUB-06,"Pinned tree resolves the missing path in this ref, not the wider project archive."
+E-0355,C-P11,qualifies,C-P03,review_required,public,PUB-19;PUB-20;PUB-02,Separate intended object-triggered audio from the inspected experiment.
+E-0356,C-P12,qualifies,C-P04,review_required,public,PUB-18;PUB-21;PUB-06,Manifest does not establish reproducibility.
+E-0417,PR-BLE-2016,precedes,PR-NFC-2017,observed_artifact,public,PUB-19;PUB-24,Chronological order of repositories; not proof of direct code inheritance.
+E-0418,PR-NFC-2017,contains,SW-MAIN,observed_artifact,public,PUB-25,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0419,PR-NFC-2017,contains,SW-EVENT,observed_artifact,public,PUB-26,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0420,PR-NFC-2017,contains,SW-NFCTHREAD,observed_artifact,public,PUB-28,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0421,PR-NFC-2017,contains,SW-NFCREADER,observed_artifact,public,PUB-27,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0422,PR-NFC-2017,contains,SW-NFCLIB,observed_artifact,public,PUB-43,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0423,PR-NFC-2017,contains,HW-PN532,observed_artifact,public,PUB-29,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0424,PR-NFC-2017,contains,SW-AUDIO,observed_artifact,public,PUB-30,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0425,PR-NFC-2017,contains,SW-FILE,observed_artifact,public,PUB-31,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0426,PR-NFC-2017,contains,SW-MIXER,observed_artifact,public,PUB-32,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0427,PR-NFC-2017,contains,SW-IO,observed_artifact,public,PUB-33,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0428,PR-NFC-2017,contains,SW-OUTPUT,observed_artifact,public,PUB-34,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0429,PR-NFC-2017,contains,HW-FEEDBACK,observed_artifact,public,PUB-33,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0430,PR-NFC-2017,contains,SW-INPUT,observed_artifact,public,PUB-25,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0431,PR-NFC-2017,contains,SW-LOOKUP,observed_artifact,public,PUB-25,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0432,PR-NFC-2017,contains,SW-DEPLOY,observed_artifact,public,PUB-35,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0433,PR-NFC-2017,contains,SW-API-SKETCH,observed_artifact,public,PUB-38,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0434,PR-NFC-2017,contains,SW-ALSA,observed_artifact,public,PUB-30,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0435,PR-NFC-2017,contains,SW-SOUNDFILE,observed_artifact,public,PUB-31,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0436,PR-NFC-2017,contains,SW-NUMPY,observed_artifact,public,PUB-32,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0437,PR-NFC-2017,contains,SW-MRAA,observed_artifact,public,PUB-34,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0438,PR-NFC-2017,contains,SW-PERIPHERY,observed_artifact,public,PUB-39,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0439,PR-NFC-2017,contains,HW-LINUX,observed_artifact,public,PUB-36,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0440,PR-NFC-2017,contains,MEDIA-DEMO,observed_artifact,public,PUB-42,Component or experimental artefact present in source tree; not certification of assembled hardware.
+E-0441,SW-MAIN,dependsOn,SW-EVENT,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0442,SW-MAIN,dependsOn,SW-NFCTHREAD,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0443,SW-MAIN,dependsOn,SW-AUDIO,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0444,SW-MAIN,dependsOn,SW-IO,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0445,SW-MAIN,dependsOn,SW-LOOKUP,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0446,SW-MAIN,dependsOn,SW-INPUT,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0447,SW-NFCTHREAD,dependsOn,SW-NFCREADER,observed_artifact,public,PUB-28,Static evidence; runtime unverified.
+E-0448,SW-NFCTHREAD,dependsOn,SW-EVENT,observed_artifact,public,PUB-28,Static evidence; runtime unverified.
+E-0449,SW-NFCREADER,dependsOn,SW-NFCLIB,observed_artifact,public,PUB-27,Static evidence; runtime unverified.
+E-0450,SW-NFCLIB,dependsOn,HW-PN532,observed_artifact,public,PUB-29,Static evidence; runtime unverified.
+E-0451,HW-PN532,dependsOn,HW-LINUX,observed_artifact,public,PUB-29,Static evidence; runtime unverified.
+E-0452,SW-AUDIO,dependsOn,SW-EVENT,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0453,SW-AUDIO,dependsOn,SW-FILE,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0454,SW-AUDIO,dependsOn,SW-MIXER,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0455,SW-AUDIO,dependsOn,SW-ALSA,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0456,SW-FILE,dependsOn,SW-SOUNDFILE,observed_artifact,public,PUB-31,Static evidence; runtime unverified.
+E-0457,SW-MIXER,dependsOn,SW-NUMPY,observed_artifact,public,PUB-32,Static evidence; runtime unverified.
+E-0458,SW-IO,dependsOn,SW-OUTPUT,observed_artifact,public,PUB-33,Static evidence; runtime unverified.
+E-0459,SW-OUTPUT,dependsOn,SW-MRAA,observed_artifact,public,PUB-34,Static evidence; runtime unverified.
+E-0460,SW-OUTPUT,dependsOn,HW-FEEDBACK,observed_artifact,public,PUB-34,Static evidence; runtime unverified.
+E-0461,SW-INPUT,dependsOn,HW-LINUX,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0462,SW-DEPLOY,dependsOn,HW-LINUX,observed_artifact,public,PUB-36,Static evidence; runtime unverified.
+E-0463,SW-LOOKUP,dependsOn,MEDIA-DEMO,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0464,SW-NFCTHREAD,emits,EV-NFC-CHANGE,observed_artifact,public,PUB-28,Static evidence; runtime unverified.
+E-0465,SW-MAIN,subscribesTo,EV-NFC-CHANGE,observed_artifact,public,PUB-26;PUB-28,Static evidence; runtime unverified.
+E-0466,SW-MAIN,emits,EV-NARR-PLAY,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0467,SW-INPUT,emits,EV-NARR-PLAY,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0468,SW-AUDIO,subscribesTo,EV-NARR-PLAY,observed_artifact,public,PUB-30;PUB-25,Static evidence; runtime unverified.
+E-0469,SW-INPUT,emits,EV-NARR-PAUSE,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0470,SW-AUDIO,subscribesTo,EV-NARR-PAUSE,observed_artifact,public,PUB-30;PUB-25,Static evidence; runtime unverified.
+E-0471,SW-INPUT,emits,EV-NARR-STOP,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0472,SW-AUDIO,subscribesTo,EV-NARR-STOP,observed_artifact,public,PUB-30;PUB-25,Static evidence; runtime unverified.
+E-0473,SW-AUDIO,subscribesTo,EV-SYS-PLAY,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0474,SW-AUDIO,subscribesTo,EV-SYS-PAUSE,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0475,SW-AUDIO,subscribesTo,EV-SYS-STOP,observed_artifact,public,PUB-30,Static evidence; runtime unverified.
+E-0476,SW-MAIN,emits,EV-BEEP,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0477,SW-INPUT,emits,EV-BEEP,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0478,SW-OUTPUT,subscribesTo,EV-BEEP,observed_artifact,public,PUB-34;PUB-25,Static evidence; runtime unverified.
+E-0479,SW-INPUT,emits,EV-VIB,observed_artifact,public,PUB-25,Static evidence; runtime unverified.
+E-0480,SW-OUTPUT,subscribesTo,EV-VIB,observed_artifact,public,PUB-34;PUB-25,Static evidence; runtime unverified.
+E-0481,SW-AUDIO,hasExperiment,EXP-AUDIO,observed_artifact,public,PUB-39,Script artefact exists; no execution or pass result.
+E-0482,SW-NFCREADER,hasExperiment,EXP-NFC,observed_artifact,public,PUB-39,Script artefact exists; no execution or pass result.
+E-0483,SW-IO,hasExperiment,EXP-IO,observed_artifact,public,PUB-39,Script artefact exists; no execution or pass result.
+E-0484,SW-PERIPHERY,hasExperiment,EXP-PERI,observed_artifact,public,PUB-39,Script artefact exists; no execution or pass result.
+E-0485,SW-INPUT,hasExperiment,EXP-KEY,observed_artifact,public,PUB-39,Script artefact exists; no execution or pass result.
+E-0486,SW-NFCREADER,informs,CAP-ID,observed_artifact,public,PUB-27,Historical design informs proposed capability; does not satisfy modern requirement.
+E-0487,SW-AUDIO,informs,CAP-NARRATION,observed_artifact,public,PUB-30,Historical design informs proposed capability; does not satisfy modern requirement.
+E-0488,SW-LOOKUP,informs,CAP-LOCAL,observed_artifact,public,PUB-25,Historical design informs proposed capability; does not satisfy modern requirement.
+E-0489,SW-API-SKETCH,informs,CAP-CATALOG,observed_artifact,public,PUB-38,Historical design informs proposed capability; does not satisfy modern requirement.
+E-0490,SW-NFCREADER,candidateReplacement,NEW-READER-ADAPTER,proposed,public,PUB-27,Design hypothesis only; compare alternatives before choosing.
+E-0491,NEW-READER-ADAPTER,informs,CAP-ID,proposed,public,,Design hypothesis; must be tested.
+E-0492,SW-EVENT,candidateReplacement,NEW-EVENT-CORE,proposed,public,PUB-26,Design hypothesis only; compare alternatives before choosing.
+E-0493,SW-LOOKUP,candidateReplacement,NEW-PACKAGE-RESOLVER,proposed,public,PUB-25,Design hypothesis only; compare alternatives before choosing.
+E-0494,NEW-PACKAGE-RESOLVER,informs,CAP-LOCAL,proposed,public,,Design hypothesis; must be tested.
+E-0495,SW-AUDIO,candidateReplacement,NEW-AUDIO,proposed,public,PUB-30,Design hypothesis only; compare alternatives before choosing.
+E-0496,NEW-AUDIO,informs,CAP-NARRATION,proposed,public,,Design hypothesis; must be tested.
+E-0497,SW-OUTPUT,candidateReplacement,NEW-IO,proposed,public,PUB-34,Design hypothesis only; compare alternatives before choosing.
+E-0498,SW-API-SKETCH,candidateReplacement,NEW-REGISTRY,proposed,public,PUB-38,Design hypothesis only; compare alternatives before choosing.
+E-0499,NEW-REGISTRY,informs,CAP-CATALOG,proposed,public,,Design hypothesis; must be tested.
+E-0500,SW-DEPLOY,candidateReplacement,NEW-DEPLOY,proposed,public,PUB-35,Design hypothesis only; compare alternatives before choosing.
+E-0501,C-P14,about,PR-NFC-2017,observed_artifact,public,PUB-23;PUB-24,Qualified historical claim; scope and unresolved questions retained.
+E-0502,C-P14,cites,PUB-23,observed_artifact,public,PUB-23,Source reference for static evidence.
+E-0503,C-P14,cites,PUB-24,observed_artifact,public,PUB-24,Source reference for static evidence.
+E-0504,C-P15,about,PR-NFC-2017,observed_artifact,public,PUB-25;PUB-26;PUB-28;PUB-30;PUB-33,Qualified historical claim; scope and unresolved questions retained.
+E-0505,C-P15,cites,PUB-25,observed_artifact,public,PUB-25,Source reference for static evidence.
+E-0506,C-P15,cites,PUB-26,observed_artifact,public,PUB-26,Source reference for static evidence.
+E-0507,C-P15,cites,PUB-28,observed_artifact,public,PUB-28,Source reference for static evidence.
+E-0508,C-P15,cites,PUB-30,observed_artifact,public,PUB-30,Source reference for static evidence.
+E-0509,C-P15,cites,PUB-33,observed_artifact,public,PUB-33,Source reference for static evidence.
+E-0510,C-P16,about,SW-NFCREADER,observed_artifact,public,PUB-27;PUB-28;PUB-29;PUB-43,Qualified historical claim; scope and unresolved questions retained.
+E-0511,C-P16,cites,PUB-27,observed_artifact,public,PUB-27,Source reference for static evidence.
+E-0512,C-P16,cites,PUB-28,observed_artifact,public,PUB-28,Source reference for static evidence.
+E-0513,C-P16,cites,PUB-29,observed_artifact,public,PUB-29,Source reference for static evidence.
+E-0514,C-P16,cites,PUB-43,observed_artifact,public,PUB-43,Source reference for static evidence.
+E-0515,C-P17,about,SW-LOOKUP,observed_artifact,public,PUB-25;PUB-40,Qualified historical claim; scope and unresolved questions retained.
+E-0516,C-P17,cites,PUB-25,observed_artifact,public,PUB-25,Source reference for static evidence.
+E-0517,C-P17,cites,PUB-40,observed_artifact,public,PUB-40,Source reference for static evidence.
+E-0518,C-P18,about,SW-AUDIO,observed_artifact,public,PUB-25;PUB-30;PUB-31;PUB-32,Qualified historical claim; scope and unresolved questions retained.
+E-0519,C-P18,cites,PUB-25,observed_artifact,public,PUB-25,Source reference for static evidence.
+E-0520,C-P18,cites,PUB-30,observed_artifact,public,PUB-30,Source reference for static evidence.
+E-0521,C-P18,cites,PUB-31,observed_artifact,public,PUB-31,Source reference for static evidence.
+E-0522,C-P18,cites,PUB-32,observed_artifact,public,PUB-32,Source reference for static evidence.
+E-0523,C-P19,about,SW-IO,observed_artifact,public,PUB-25;PUB-33;PUB-34,Qualified historical claim; scope and unresolved questions retained.
+E-0524,C-P19,cites,PUB-25,observed_artifact,public,PUB-25,Source reference for static evidence.
+E-0525,C-P19,cites,PUB-33,observed_artifact,public,PUB-33,Source reference for static evidence.
+E-0526,C-P19,cites,PUB-34,observed_artifact,public,PUB-34,Source reference for static evidence.
+E-0527,C-P20,about,SW-API-SKETCH,observed_artifact,public,PUB-23;PUB-38;PUB-44,Qualified historical claim; scope and unresolved questions retained.
+E-0528,C-P20,cites,PUB-23,observed_artifact,public,PUB-23,Source reference for static evidence.
+E-0529,C-P20,cites,PUB-38,observed_artifact,public,PUB-38,Source reference for static evidence.
+E-0530,C-P20,cites,PUB-44,observed_artifact,public,PUB-44,Source reference for static evidence.
+E-0531,C-P21,about,SW-PERIPHERY,observed_artifact,public,PUB-33;PUB-34;PUB-39;PUB-41;PUB-45,Qualified historical claim; scope and unresolved questions retained.
+E-0532,C-P21,cites,PUB-33,observed_artifact,public,PUB-33,Source reference for static evidence.
+E-0533,C-P21,cites,PUB-34,observed_artifact,public,PUB-34,Source reference for static evidence.
+E-0534,C-P21,cites,PUB-39,observed_artifact,public,PUB-39,Source reference for static evidence.
+E-0535,C-P21,cites,PUB-41,observed_artifact,public,PUB-41,Source reference for static evidence.
+E-0536,C-P21,cites,PUB-45,observed_artifact,public,PUB-45,Source reference for static evidence.
+E-0537,C-P22,about,SW-DEPLOY,observed_artifact,public,PUB-25;PUB-26;PUB-35;PUB-37,Qualified historical claim; scope and unresolved questions retained.
+E-0538,C-P22,cites,PUB-25,observed_artifact,public,PUB-25,Source reference for static evidence.
+E-0539,C-P22,cites,PUB-26,observed_artifact,public,PUB-26,Source reference for static evidence.
+E-0540,C-P22,cites,PUB-35,observed_artifact,public,PUB-35,Source reference for static evidence.
+E-0541,C-P22,cites,PUB-37,observed_artifact,public,PUB-37,Source reference for static evidence.
+E-0542,C-P23,about,MEDIA-DEMO,observed_artifact,public,PUB-23;PUB-42,Qualified historical claim; scope and unresolved questions retained.
+E-0543,C-P23,cites,PUB-23,observed_artifact,public,PUB-23,Source reference for static evidence.
+E-0544,C-P23,cites,PUB-42,observed_artifact,public,PUB-42,Source reference for static evidence.
+E-0545,C-P24,about,PR-NFC-2017,observed_artifact,public,PUB-23;PUB-39,Qualified historical claim; scope and unresolved questions retained.
+E-0546,C-P24,cites,PUB-23,observed_artifact,public,PUB-23,Source reference for static evidence.
+E-0547,C-P24,cites,PUB-39,observed_artifact,public,PUB-39,Source reference for static evidence.
+E-0548,C-P25,about,PR-NFC-2017,observed_artifact,public,PUB-19;PUB-23;PUB-24;PUB-25,Qualified historical claim; scope and unresolved questions retained.
+E-0549,C-P25,cites,PUB-19,observed_artifact,public,PUB-19,Source reference for static evidence.
+E-0550,C-P25,cites,PUB-23,observed_artifact,public,PUB-23,Source reference for static evidence.
+E-0551,C-P25,cites,PUB-24,observed_artifact,public,PUB-24,Source reference for static evidence.
+E-0552,C-P25,cites,PUB-25,observed_artifact,public,PUB-25,Source reference for static evidence.
+E-0553,C-P25,qualifies,C-P11,review_required,public,PUB-19;PUB-23;PUB-24,2016 nonworking BLE commit is not evidence that later code was absent or failed.
+E-0554,C-P25,qualifies,C-P06,review_required,public,PUB-04;PUB-23;PUB-24,Numbered generation mapping remains unresolved; do not equate code with demonstration.

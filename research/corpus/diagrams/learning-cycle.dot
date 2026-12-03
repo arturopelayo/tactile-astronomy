@@ -1,0 +1,21 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad=0.24, nodesep=0.40, ranksep=0.75, splines=polyline, fontname="DejaVu Sans", fontsize=19, labelloc=t, label="Instructional design | constructive alignment and feedback", labeljust=l, outputorder=edgesfirst];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12", penwidth=1.3, color="#43576B", fontcolor="#152C3F"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#526775", fontcolor="#30485C", arrowsize=0.7, penwidth=1.2];
+need [label="Functional access needs\n+ curriculum context", fillcolor="#E9F0F9", color="#254A73", shape=box, style="rounded,filled"];
+outcome [label="Observable learning\noutcome", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+evidence [label="Accessible evidence\nof understanding", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+activity [label="Inquiry / manipulation\ncomparison / explanation", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+rep [label="Representation +\nchosen modalities", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+test [label="Formative co-design\n+ baseline comparator", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+assess [label="Observe learning, access\nand educator effort", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+decide [label="Review limitations\nrevise or stop", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+need -> outcome;
+outcome -> evidence;
+evidence -> activity;
+activity -> rep;
+rep -> test;
+test -> assess;
+assess -> decide;
+decide -> need [label="iterate", style=dashed, color="#196B68", constraint=false];
+}

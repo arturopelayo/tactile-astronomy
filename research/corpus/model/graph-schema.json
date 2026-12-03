@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tactile Education qualified graph",
+  "type": "object",
+  "required": [
+    "version",
+    "scope",
+    "as_of",
+    "description",
+    "nodes",
+    "edges"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "scope": {
+      "enum": [
+        "public",
+        "restricted"
+      ]
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "description": {
+      "type": "string"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "label",
+          "definition",
+          "status",
+          "visibility",
+          "source_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*$"
+          },
+          "type": {
+            "enum": [
+              "Platform",
+              "Programme",
+              "Principle",
+              "Capability",
+              "LearningExperience",
+              "LearningOutcome",
+              "AccessNeed",
+              "Activity",
+              "Assessment",
+              "ScientificSource",
+              "CulturalSource",
+              "Representation",
+              "Transformation",
+              "RightsRecord",
+              "PhysicalObjectType",
+              "PhysicalInstance",
+              "FabricationProfile",
+              "FabricationRun",
+              "Component",
+              "Prototype",
+              "Identifier",
+              "Reader",
+              "ContentVariant",
+              "ContentPackage",
+              "InteractionEvent",
+              "Organisation",
+              "Actor",
+              "Site",
+              "Service",
+              "Opportunity",
+              "Requirement",
+              "Review",
+              "Evaluation",
+              "Test",
+              "Decision",
+              "Event",
+              "Relationship",
+              "Commitment",
+              "EvidenceSource",
+              "Claim"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "design_principle",
+              "candidate",
+              "historical_report",
+              "public_artifact",
+              "documented_intent",
+              "primary_document",
+              "recorded_arrangement",
+              "self_reported_delivery",
+              "independent_response",
+              "observed_artifact",
+              "explicit_refusal",
+              "disputed",
+              "conditional",
+              "unknown",
+              "review_required",
+              "superseded",
+              "verified_structure"
+            ]
+          },
+          "visibility": {
+            "enum": [
+              "public",
+              "restricted"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "subject",
+          "predicate",
+          "object",
+          "status",
+          "visibility",
+          "source_ids",
+          "note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^E-[0-9]+$"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "predicate": {
+            "enum": [
+              "contains",
+              "embodies",
+              "addresses",
+              "uses",
+              "derivedFrom",
+              "specifies",
+              "produces",
+              "binds",
+              "assesses",
+              "requires",
+              "enables",
+              "cites",
+              "about",
+              "contradicts",
+              "qualifies",
+              "supersedes",
+              "consideredFor",
+              "concerns",
+              "hasRights",
+              "deliveredAt",
+              "participatesIn",
+              "hasAssessment",
+              "hasProfile",
+              "hasInstance",
+              "precedes",
+              "dependsOn",
+              "emits",
+              "subscribesTo",
+              "hasExperiment",
+              "informs",
+              "candidateReplacement"
+            ]
+          },
+          "object": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "design_principle",
+              "candidate",
+              "historical_report",
+              "public_artifact",
+              "documented_intent",
+              "primary_document",
+              "recorded_arrangement",
+              "self_reported_delivery",
+              "independent_response",
+              "observed_artifact",
+              "explicit_refusal",
+              "disputed",
+              "conditional",
+              "unknown",
+              "review_required",
+              "superseded",
+              "verified_structure"
+            ]
+          },
+          "visibility": {
+            "enum": [
+              "public",
+              "restricted"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

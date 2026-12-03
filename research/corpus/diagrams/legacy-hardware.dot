@@ -1,0 +1,25 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.65", fontname="Arial", labelloc=t, fontsize=20, label="2017 hardware dependencies — logical interfaces, not a schematic"];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, fillcolor="#e9f1f5", color="#50758a", margin="0.16,0.10"];
+edge [fontname="Arial", fontsize=10, color="#527483", arrowsize=0.7];
+host [label="Linux compute / board unknown"];
+nfc [label="PN532 / I2C config"];
+input [label="evdev keyboard"];
+audio [label="ALSA PCM"];
+gpio [label="MRAA GPIO output"];
+feedback [label="Beep / vibration"];
+peri [label="Separate periphery experiments"];
+buttons [label="Buttons + RGB LEDs"];
+adc [label="I2C ADC experiment"];
+pwm [label="PWM sketch"];
+missing [label="Unrecovered PCB / BOM / CAD"];
+host -> nfc [label="configuration"];
+host -> input [label="device input"];
+host -> audio [label="PCM"];
+host -> gpio [label="runtime"];
+gpio -> feedback [label="logical output"];
+peri -> buttons [label="manual script"];
+peri -> adc [label="manual script"];
+peri -> pwm [label="incomplete sketch"];
+host -> missing [label="requires recovery"];
+}

@@ -1,0 +1,516 @@
+{
+  "version": "0.5.0",
+  "classes": {
+    "Platform": "An integrated service and knowledge ecosystem with a defined purpose.",
+    "Programme": "A bounded educational or research initiative within a platform.",
+    "Principle": "A normative design or governance commitment, not an outcome.",
+    "Capability": "A function needed or proposed to support an experience or service.",
+    "LearningExperience": "A coherent instructional experience with intended outcomes.",
+    "LearningOutcome": "An observable intended learner capability.",
+    "AccessNeed": "A functional access requirement; never a diagnosis or learner identity.",
+    "Activity": "A learner action intended to support an outcome.",
+    "Assessment": "A proposed or reviewed method for gathering learning evidence.",
+    "ScientificSource": "A scientific measurement, model, catalogue or engineering data source; candidates require verification.",
+    "CulturalSource": "A cultural knowledge or collection source, subject to appropriate authority and rights.",
+    "Representation": "A digital or physical-design representation of a source or didactic concept.",
+    "Transformation": "A documented operation deriving or adapting a representation.",
+    "RightsRecord": "A record of permission, licence, attribution or restriction for a specific resource.",
+    "PhysicalObjectType": "An object design or class, not a specific manufactured item.",
+    "PhysicalInstance": "A specific manufactured object; not inferred from design files.",
+    "FabricationProfile": "Versioned parameters, material, process, assembly and QA instructions.",
+    "FabricationRun": "An actual fabrication event with results; separate from plan.",
+    "Component": "A component in a device, object or bill of materials.",
+    "Prototype": "A bounded prototype or reported generation; status and evidence are separate.",
+    "Identifier": "A resource or object identity mechanism; not a personal identifier.",
+    "Reader": "A device or service resolving a deliberate object selection.",
+    "ContentVariant": "A versioned accessible content variant in a language and modality.",
+    "ContentPackage": "A coherent versioned bundle of approved content and resource bindings.",
+    "InteractionEvent": "A runtime event, recorded only with appropriate privacy controls.",
+    "Organisation": "An organisation or institution, not inherently a project partner.",
+    "Actor": "A person or contributor role; personal evidence is restricted.",
+    "Site": "A location or type of delivery setting.",
+    "Service": "An organised capability and service handoff.",
+    "Opportunity": "A potential application or relationship, not a committed project.",
+    "Requirement": "An explicit constraint or need requiring verification.",
+    "Review": "A scoped review with result and evidence.",
+    "Evaluation": "A scoped evaluation of access, learning, fabrication or service outcomes.",
+    "Test": "A test definition or executed test, distinguished by status.",
+    "Decision": "A recorded decision or proposed decision.",
+    "Event": "A historical or proposed occurrence; distinguish planned and reported.",
+    "Relationship": "A qualified relationship record, not an inferred endorsement.",
+    "Commitment": "A qualified proposal or agreement with conditions and evidence of fulfilment separately.",
+    "EvidenceSource": "A source locator and description, not the truth of every statement in it.",
+    "Claim": "A qualified assertion about a subject, with status, time, source, scope and uncertainty."
+  },
+  "relations": {
+    "contains": {
+      "domain": [
+        "Platform",
+        "Programme",
+        "LearningExperience",
+        "ContentPackage",
+        "Service",
+        "Prototype",
+        "PhysicalObjectType"
+      ],
+      "range": [
+        "Programme",
+        "LearningExperience",
+        "Activity",
+        "ContentVariant",
+        "Capability",
+        "Service",
+        "Component",
+        "PhysicalObjectType",
+        "ContentPackage"
+      ]
+    },
+    "embodies": {
+      "domain": [
+        "Platform",
+        "Programme",
+        "Service",
+        "LearningExperience"
+      ],
+      "range": [
+        "Principle"
+      ]
+    },
+    "addresses": {
+      "domain": [
+        "LearningExperience",
+        "Activity",
+        "Service",
+        "Capability",
+        "PhysicalObjectType",
+        "ContentVariant"
+      ],
+      "range": [
+        "LearningOutcome",
+        "AccessNeed",
+        "Requirement"
+      ]
+    },
+    "uses": {
+      "domain": [
+        "LearningExperience",
+        "Activity",
+        "Service",
+        "Capability",
+        "Prototype",
+        "Reader",
+        "ContentPackage",
+        "PhysicalObjectType",
+        "Representation",
+        "FabricationRun"
+      ],
+      "range": [
+        "Representation",
+        "PhysicalObjectType",
+        "Reader",
+        "Identifier",
+        "ContentPackage",
+        "ContentVariant",
+        "ScientificSource",
+        "CulturalSource",
+        "Component",
+        "FabricationProfile",
+        "Capability",
+        "Transformation",
+        "RightsRecord",
+        "Service"
+      ]
+    },
+    "derivedFrom": {
+      "domain": [
+        "Representation"
+      ],
+      "range": [
+        "ScientificSource",
+        "CulturalSource",
+        "Representation"
+      ]
+    },
+    "specifies": {
+      "domain": [
+        "FabricationProfile",
+        "ContentPackage",
+        "Requirement",
+        "Decision"
+      ],
+      "range": [
+        "PhysicalObjectType",
+        "Representation",
+        "Identifier",
+        "Capability",
+        "Service",
+        "ContentVariant",
+        "FabricationProfile"
+      ]
+    },
+    "produces": {
+      "domain": [
+        "FabricationRun",
+        "FabricationProfile",
+        "Transformation"
+      ],
+      "range": [
+        "PhysicalInstance",
+        "Representation",
+        "PhysicalObjectType"
+      ]
+    },
+    "binds": {
+      "domain": [
+        "Identifier",
+        "ContentPackage"
+      ],
+      "range": [
+        "PhysicalObjectType",
+        "ContentPackage",
+        "Representation",
+        "ContentVariant"
+      ]
+    },
+    "assesses": {
+      "domain": [
+        "Assessment",
+        "Evaluation",
+        "Test",
+        "Review"
+      ],
+      "range": [
+        "LearningOutcome",
+        "AccessNeed",
+        "Requirement",
+        "Capability",
+        "Representation",
+        "PhysicalObjectType",
+        "ContentPackage",
+        "Service"
+      ]
+    },
+    "requires": {
+      "domain": [
+        "Platform",
+        "Programme",
+        "LearningExperience",
+        "Representation",
+        "PhysicalObjectType",
+        "Reader",
+        "ContentPackage",
+        "Service",
+        "Capability",
+        "Opportunity",
+        "Decision"
+      ],
+      "range": [
+        "Requirement",
+        "Capability",
+        "RightsRecord",
+        "Review",
+        "Test",
+        "ContentPackage",
+        "Service",
+        "AccessNeed"
+      ]
+    },
+    "enables": {
+      "domain": [
+        "Capability",
+        "Service",
+        "Programme",
+        "ContentPackage",
+        "Principle",
+        "Reader",
+        "PhysicalObjectType",
+        "Representation"
+      ],
+      "range": [
+        "Capability",
+        "Service",
+        "Opportunity",
+        "LearningExperience",
+        "Programme"
+      ]
+    },
+    "cites": {
+      "domain": [
+        "Claim"
+      ],
+      "range": [
+        "EvidenceSource"
+      ]
+    },
+    "about": {
+      "domain": [
+        "Claim"
+      ],
+      "range": [
+        "Platform",
+        "Programme",
+        "Principle",
+        "Capability",
+        "LearningExperience",
+        "LearningOutcome",
+        "AccessNeed",
+        "Activity",
+        "Assessment",
+        "ScientificSource",
+        "CulturalSource",
+        "Representation",
+        "Transformation",
+        "RightsRecord",
+        "PhysicalObjectType",
+        "PhysicalInstance",
+        "FabricationProfile",
+        "FabricationRun",
+        "Component",
+        "Prototype",
+        "Identifier",
+        "Reader",
+        "ContentVariant",
+        "ContentPackage",
+        "InteractionEvent",
+        "Organisation",
+        "Actor",
+        "Site",
+        "Service",
+        "Opportunity",
+        "Requirement",
+        "Review",
+        "Evaluation",
+        "Test",
+        "Decision",
+        "Event",
+        "Relationship",
+        "Commitment",
+        "EvidenceSource",
+        "Claim"
+      ]
+    },
+    "contradicts": {
+      "domain": [
+        "Claim"
+      ],
+      "range": [
+        "Claim"
+      ]
+    },
+    "qualifies": {
+      "domain": [
+        "Claim"
+      ],
+      "range": [
+        "Claim"
+      ]
+    },
+    "supersedes": {
+      "domain": [
+        "Claim",
+        "Decision",
+        "Representation",
+        "ContentPackage",
+        "FabricationProfile"
+      ],
+      "range": [
+        "Claim",
+        "Decision",
+        "Representation",
+        "ContentPackage",
+        "FabricationProfile"
+      ]
+    },
+    "consideredFor": {
+      "domain": [
+        "Organisation",
+        "Actor",
+        "Opportunity",
+        "Relationship"
+      ],
+      "range": [
+        "Opportunity",
+        "Programme",
+        "Service",
+        "Capability"
+      ]
+    },
+    "concerns": {
+      "domain": [
+        "Commitment",
+        "Relationship",
+        "Event",
+        "Review",
+        "Decision"
+      ],
+      "range": [
+        "Organisation",
+        "Actor",
+        "Programme",
+        "Prototype",
+        "Capability",
+        "Service",
+        "PhysicalObjectType",
+        "Opportunity",
+        "Representation",
+        "Site"
+      ]
+    },
+    "hasRights": {
+      "domain": [
+        "Representation",
+        "ScientificSource",
+        "CulturalSource",
+        "ContentVariant",
+        "ContentPackage",
+        "PhysicalObjectType"
+      ],
+      "range": [
+        "RightsRecord"
+      ]
+    },
+    "deliveredAt": {
+      "domain": [
+        "Service",
+        "LearningExperience",
+        "Programme"
+      ],
+      "range": [
+        "Site"
+      ]
+    },
+    "participatesIn": {
+      "domain": [
+        "Actor",
+        "Organisation"
+      ],
+      "range": [
+        "Relationship",
+        "Event",
+        "Programme",
+        "Service"
+      ]
+    },
+    "hasAssessment": {
+      "domain": [
+        "LearningExperience"
+      ],
+      "range": [
+        "Assessment"
+      ]
+    },
+    "hasProfile": {
+      "domain": [
+        "PhysicalObjectType"
+      ],
+      "range": [
+        "FabricationProfile"
+      ]
+    },
+    "hasInstance": {
+      "domain": [
+        "PhysicalObjectType"
+      ],
+      "range": [
+        "PhysicalInstance"
+      ]
+    },
+    "precedes": {
+      "domain": [
+        "Event",
+        "Prototype",
+        "Decision"
+      ],
+      "range": [
+        "Event",
+        "Prototype",
+        "Decision"
+      ]
+    },
+    "dependsOn": {
+      "domain": [
+        "Component"
+      ],
+      "range": [
+        "Component"
+      ]
+    },
+    "emits": {
+      "domain": [
+        "Component"
+      ],
+      "range": [
+        "InteractionEvent"
+      ]
+    },
+    "subscribesTo": {
+      "domain": [
+        "Component"
+      ],
+      "range": [
+        "InteractionEvent"
+      ]
+    },
+    "hasExperiment": {
+      "domain": [
+        "Component",
+        "Prototype"
+      ],
+      "range": [
+        "Test"
+      ]
+    },
+    "informs": {
+      "domain": [
+        "Component",
+        "Prototype",
+        "Test"
+      ],
+      "range": [
+        "Capability",
+        "Requirement"
+      ]
+    },
+    "candidateReplacement": {
+      "domain": [
+        "Component"
+      ],
+      "range": [
+        "Component"
+      ]
+    }
+  },
+  "statuses": [
+    "proposed",
+    "design_principle",
+    "candidate",
+    "historical_report",
+    "public_artifact",
+    "documented_intent",
+    "primary_document",
+    "recorded_arrangement",
+    "self_reported_delivery",
+    "independent_response",
+    "observed_artifact",
+    "explicit_refusal",
+    "disputed",
+    "conditional",
+    "unknown",
+    "review_required",
+    "superseded",
+    "verified_structure"
+  ],
+  "historical_statuses": [
+    "conditional",
+    "disputed",
+    "documented_intent",
+    "explicit_refusal",
+    "historical_report",
+    "independent_response",
+    "observed_artifact",
+    "primary_document",
+    "public_artifact",
+    "recorded_arrangement",
+    "self_reported_delivery"
+  ]
+}

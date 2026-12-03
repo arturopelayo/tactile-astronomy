@@ -1,0 +1,34 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.65", fontname="Arial", labelloc=t, fontsize=20, label="V5 candidate modernisation — no implementation implied"];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, fillcolor="#e9f1f5", color="#50758a", margin="0.16,0.10"];
+edge [fontname="Arial", fontsize=10, color="#527483", arrowsize=0.7];
+nfc [label="Historical NFC reader"];
+event [label="Historical EventHub"];
+local [label="Hardcoded file lookup"];
+audio [label="Legacy audio worker"];
+io [label="MRAA GPIO"];
+api [label="API sketch"];
+build [label="Legacy Python 2 template"];
+nn [label="Reader adapter + fake device"];
+ne [label="Typed event core"];
+nl [label="Offline versioned package resolver"];
+na [label="Accessible licensed audio"];
+ni [label="Safe feedback adapter"];
+nr [label="Schema / registry / authoring"];
+nb [label="Supported secure build"];
+test [label="Contract and negative tests"];
+nfc -> nn [label="candidate"];
+event -> ne [label="candidate"];
+local -> nl [label="candidate"];
+audio -> na [label="candidate"];
+io -> ni [label="candidate"];
+api -> nr [label="candidate"];
+build -> nb [label="candidate"];
+nn -> test [label="verify"];
+ne -> test [label="verify"];
+nl -> test [label="verify"];
+na -> test [label="verify"];
+ni -> test [label="verify"];
+nr -> test [label="verify"];
+nb -> test [label="verify"];
+}

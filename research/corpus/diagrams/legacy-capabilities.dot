@@ -1,0 +1,24 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.65", fontname="Arial", labelloc=t, fontsize=20, label="Observed artefacts versus unresolved capability verification"];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, fillcolor="#e9f1f5", color="#50758a", margin="0.16,0.10"];
+edge [fontname="Arial", fontsize=10, color="#527483", arrowsize=0.7];
+src [label="2017 source evidence"];
+id [label="Tag UID detection"];
+play [label="Local playback code"];
+v [label="Timed output code"];
+menu [label="Object/menu sketch"];
+manual [label="Manual experiment files"];
+tests [label="Future isolated contract tests"];
+pcb [label="As-built board + runtime unknown"];
+edu [label="Learner efficacy unknown"];
+src -> id [label="observed code"];
+src -> play [label="observed code"];
+src -> v [label="observed code"];
+src -> menu [label="design only"];
+src -> manual [label="not test results"];
+id -> tests [label="proposed test"];
+play -> tests [label="proposed test"];
+v -> tests [label="proposed test"];
+tests -> pcb [label="requires bench verification"];
+pcb -> edu [label="requires separate learner evaluation"];
+}

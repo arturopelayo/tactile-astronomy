@@ -1,0 +1,25 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.65", fontname="Arial", labelloc=t, fontsize=20, label="2017 runtime — static code, not tested"];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, fillcolor="#e9f1f5", color="#50758a", margin="0.16,0.10"];
+edge [fontname="Arial", fontsize=10, color="#527483", arrowsize=0.7];
+start [label="start.sh / Python 2"];
+main [label="MainThread + keyboard"];
+nfc [label="NFCThread / libnfc"];
+bus [label="EventHub / mailboxes"];
+lookup [label="Hardcoded local UID lookup"];
+audio [label="AudioThread / two voices"];
+mix [label="SoundFile + NumPy + ALSA"];
+io [label="IOThread / OutputIO"];
+h [label="Beep / vibration outputs"];
+sketch [label="API sketch (not connected)"];
+start -> main [label="launch"];
+main -> nfc [label="start worker"];
+nfc -> bus [label="tagchange"];
+bus -> main [label="dispatch"];
+main -> lookup [label="resolve"];
+main -> bus [label="play / feedback"];
+bus -> audio [label="narration events"];
+audio -> mix [label="decode / mix / play"];
+bus -> io [label="timed events"];
+io -> h [label="GPIO"];
+}

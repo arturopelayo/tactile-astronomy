@@ -1,0 +1,34 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad=0.24, nodesep=0.40, ranksep=0.75, splines=polyline, fontname="DejaVu Sans", fontsize=19, labelloc=t, label="Scientific resource lifecycle | provenance before release", labeljust=l, outputorder=edgesfirst];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12", penwidth=1.3, color="#43576B", fontcolor="#152C3F"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#526775", fontcolor="#30485C", arrowsize=0.7, penwidth=1.2];
+source [label="Source asset\nmeasurements / model / art", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+rights [label="Rights + cultural\nauthority confirmed?", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+original [label="Immutable original\nversion + digest", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+classify [label="Classify representation\nunits / uncertainty", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+adapt [label="Tactile adaptation\nrecord transformations", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+profile [label="Fabrication profile\nQA and safe handling", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+content [label="Accessible content\noutcome + language", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+review [label="Science, culture, access\nand fabrication review", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+pilot [label="Education evaluation\nwith co-designers", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+release [label="Released package\nversion + manifest", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+reject [label="Quarantine / revise\nno unapproved release", fillcolor="#FCEBED", color="#A13747", shape=box, style="rounded,filled"];
+withdraw [label="Withdraw / supersede\nretain provenance", fillcolor="#FCEBED", color="#A13747", shape=box, style="rounded,filled"];
+source -> rights;
+rights -> original [label="yes"];
+rights -> reject [label="no / unknown", color="#A13747", style=dashed];
+original -> classify;
+classify -> adapt;
+adapt -> profile;
+adapt -> content;
+profile -> review;
+content -> review;
+review -> pilot [label="pass"];
+review -> reject [label="fail", color="#A13747", style=dashed];
+pilot -> release [label="pass"];
+pilot -> reject [label="fail", color="#A13747", style=dashed];
+release -> withdraw [label="new evidence", style=dashed, color="#9B5227"];
+reject -> adapt [label="repair", style=dashed, color="#196B68", constraint=false];
+{ rank=same; profile; content; }
+{ rank=same; pilot; reject; }
+}

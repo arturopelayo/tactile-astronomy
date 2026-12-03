@@ -1,0 +1,22 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.65", fontname="Arial", labelloc=t, fontsize=20, label="Commit lineage — repository evidence, not prototype-generation certification"];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, fillcolor="#e9f1f5", color="#50758a", margin="0.16,0.10"];
+edge [fontname="Arial", fontsize=10, color="#527483", arrowsize=0.7];
+a [label="Aug–Sep 2016: BLE experiment"];
+b [label="Jan 2017: container / native dependencies"];
+c [label="29 Jan: NFC + event hub + I/O"];
+d [label="31 Jan: audio out"];
+e [label="3 Feb: first prototype commit"];
+f [label="13 Mar: before switch to periphery"];
+g [label="23 Jul: API sketch / audio / tests"];
+h [label="1 Aug: README / pinned head"];
+i [label="Later PCB / Alexa / field evidence: unresolved"];
+a -> b [label="chronological, ancestry unproven"];
+b -> c [label="commit order"];
+c -> d [label="commit order"];
+d -> e [label="commit order"];
+e -> f [label="commit order"];
+f -> g [label="commit order"];
+g -> h [label="commit order"];
+h -> i [label="reconcile separately"];
+}

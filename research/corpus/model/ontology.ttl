@@ -1,0 +1,105 @@
+@prefix te: <urn:te:vocab:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:te:ontology:0.5.0> a owl:Ontology ; rdfs:comment "Provisional Tactile Education vocabulary. Qualified assertions carry status and evidence. No raw operational relationship is inferred." .
+te:QualifiedRelation a owl:Class ; rdfs:label "Qualified relation" .
+te:Platform a owl:Class ; rdfs:label "Platform" ; rdfs:comment "An integrated service and knowledge ecosystem with a defined purpose." .
+te:Programme a owl:Class ; rdfs:label "Programme" ; rdfs:comment "A bounded educational or research initiative within a platform." .
+te:Principle a owl:Class ; rdfs:label "Principle" ; rdfs:comment "A normative design or governance commitment, not an outcome." .
+te:Capability a owl:Class ; rdfs:label "Capability" ; rdfs:comment "A function needed or proposed to support an experience or service." .
+te:LearningExperience a owl:Class ; rdfs:label "LearningExperience" ; rdfs:comment "A coherent instructional experience with intended outcomes." .
+te:LearningOutcome a owl:Class ; rdfs:label "LearningOutcome" ; rdfs:comment "An observable intended learner capability." .
+te:AccessNeed a owl:Class ; rdfs:label "AccessNeed" ; rdfs:comment "A functional access requirement; never a diagnosis or learner identity." .
+te:Activity a owl:Class ; rdfs:label "Activity" ; rdfs:comment "A learner action intended to support an outcome." .
+te:Assessment a owl:Class ; rdfs:label "Assessment" ; rdfs:comment "A proposed or reviewed method for gathering learning evidence." .
+te:ScientificSource a owl:Class ; rdfs:label "ScientificSource" ; rdfs:comment "A scientific measurement, model, catalogue or engineering data source; candidates require verification." .
+te:CulturalSource a owl:Class ; rdfs:label "CulturalSource" ; rdfs:comment "A cultural knowledge or collection source, subject to appropriate authority and rights." .
+te:Representation a owl:Class ; rdfs:label "Representation" ; rdfs:comment "A digital or physical-design representation of a source or didactic concept." .
+te:Transformation a owl:Class ; rdfs:label "Transformation" ; rdfs:comment "A documented operation deriving or adapting a representation." .
+te:RightsRecord a owl:Class ; rdfs:label "RightsRecord" ; rdfs:comment "A record of permission, licence, attribution or restriction for a specific resource." .
+te:PhysicalObjectType a owl:Class ; rdfs:label "PhysicalObjectType" ; rdfs:comment "An object design or class, not a specific manufactured item." .
+te:PhysicalInstance a owl:Class ; rdfs:label "PhysicalInstance" ; rdfs:comment "A specific manufactured object; not inferred from design files." .
+te:FabricationProfile a owl:Class ; rdfs:label "FabricationProfile" ; rdfs:comment "Versioned parameters, material, process, assembly and QA instructions." .
+te:FabricationRun a owl:Class ; rdfs:label "FabricationRun" ; rdfs:comment "An actual fabrication event with results; separate from plan." .
+te:Component a owl:Class ; rdfs:label "Component" ; rdfs:comment "A component in a device, object or bill of materials." .
+te:Prototype a owl:Class ; rdfs:label "Prototype" ; rdfs:comment "A bounded prototype or reported generation; status and evidence are separate." .
+te:Identifier a owl:Class ; rdfs:label "Identifier" ; rdfs:comment "A resource or object identity mechanism; not a personal identifier." .
+te:Reader a owl:Class ; rdfs:label "Reader" ; rdfs:comment "A device or service resolving a deliberate object selection." .
+te:ContentVariant a owl:Class ; rdfs:label "ContentVariant" ; rdfs:comment "A versioned accessible content variant in a language and modality." .
+te:ContentPackage a owl:Class ; rdfs:label "ContentPackage" ; rdfs:comment "A coherent versioned bundle of approved content and resource bindings." .
+te:InteractionEvent a owl:Class ; rdfs:label "InteractionEvent" ; rdfs:comment "A runtime event, recorded only with appropriate privacy controls." .
+te:Organisation a owl:Class ; rdfs:label "Organisation" ; rdfs:comment "An organisation or institution, not inherently a project partner." .
+te:Actor a owl:Class ; rdfs:label "Actor" ; rdfs:comment "A person or contributor role; personal evidence is restricted." .
+te:Site a owl:Class ; rdfs:label "Site" ; rdfs:comment "A location or type of delivery setting." .
+te:Service a owl:Class ; rdfs:label "Service" ; rdfs:comment "An organised capability and service handoff." .
+te:Opportunity a owl:Class ; rdfs:label "Opportunity" ; rdfs:comment "A potential application or relationship, not a committed project." .
+te:Requirement a owl:Class ; rdfs:label "Requirement" ; rdfs:comment "An explicit constraint or need requiring verification." .
+te:Review a owl:Class ; rdfs:label "Review" ; rdfs:comment "A scoped review with result and evidence." .
+te:Evaluation a owl:Class ; rdfs:label "Evaluation" ; rdfs:comment "A scoped evaluation of access, learning, fabrication or service outcomes." .
+te:Test a owl:Class ; rdfs:label "Test" ; rdfs:comment "A test definition or executed test, distinguished by status." .
+te:Decision a owl:Class ; rdfs:label "Decision" ; rdfs:comment "A recorded decision or proposed decision." .
+te:Event a owl:Class ; rdfs:label "Event" ; rdfs:comment "A historical or proposed occurrence; distinguish planned and reported." .
+te:Relationship a owl:Class ; rdfs:label "Relationship" ; rdfs:comment "A qualified relationship record, not an inferred endorsement." .
+te:Commitment a owl:Class ; rdfs:label "Commitment" ; rdfs:comment "A qualified proposal or agreement with conditions and evidence of fulfilment separately." .
+te:EvidenceSource a owl:Class ; rdfs:label "EvidenceSource" ; rdfs:comment "A source locator and description, not the truth of every statement in it." .
+te:Claim a owl:Class ; rdfs:label "Claim" ; rdfs:comment "A qualified assertion about a subject, with status, time, source, scope and uncertainty." .
+te:contains a rdf:Property ; rdfs:label "contains" ; rdfs:comment "Qualified relation predicate; application domain Platform, Programme, LearningExperience, ContentPackage, Service, Prototype, PhysicalObjectType; range Programme, LearningExperience, Activity, ContentVariant, Capability, Service, Component, PhysicalObjectType, ContentPackage. Semantic validation uses vocabulary.json." .
+te:embodies a rdf:Property ; rdfs:label "embodies" ; rdfs:comment "Qualified relation predicate; application domain Platform, Programme, Service, LearningExperience; range Principle. Semantic validation uses vocabulary.json." .
+te:addresses a rdf:Property ; rdfs:label "addresses" ; rdfs:comment "Qualified relation predicate; application domain LearningExperience, Activity, Service, Capability, PhysicalObjectType, ContentVariant; range LearningOutcome, AccessNeed, Requirement. Semantic validation uses vocabulary.json." .
+te:uses a rdf:Property ; rdfs:label "uses" ; rdfs:comment "Qualified relation predicate; application domain LearningExperience, Activity, Service, Capability, Prototype, Reader, ContentPackage, PhysicalObjectType, Representation, FabricationRun; range Representation, PhysicalObjectType, Reader, Identifier, ContentPackage, ContentVariant, ScientificSource, CulturalSource, Component, FabricationProfile, Capability, Transformation, RightsRecord, Service. Semantic validation uses vocabulary.json." .
+te:derivedFrom a rdf:Property ; rdfs:label "derivedFrom" ; rdfs:comment "Qualified relation predicate; application domain Representation; range ScientificSource, CulturalSource, Representation. Semantic validation uses vocabulary.json." .
+te:specifies a rdf:Property ; rdfs:label "specifies" ; rdfs:comment "Qualified relation predicate; application domain FabricationProfile, ContentPackage, Requirement, Decision; range PhysicalObjectType, Representation, Identifier, Capability, Service, ContentVariant, FabricationProfile. Semantic validation uses vocabulary.json." .
+te:produces a rdf:Property ; rdfs:label "produces" ; rdfs:comment "Qualified relation predicate; application domain FabricationRun, FabricationProfile, Transformation; range PhysicalInstance, Representation, PhysicalObjectType. Semantic validation uses vocabulary.json." .
+te:binds a rdf:Property ; rdfs:label "binds" ; rdfs:comment "Qualified relation predicate; application domain Identifier, ContentPackage; range PhysicalObjectType, ContentPackage, Representation, ContentVariant. Semantic validation uses vocabulary.json." .
+te:assesses a rdf:Property ; rdfs:label "assesses" ; rdfs:comment "Qualified relation predicate; application domain Assessment, Evaluation, Test, Review; range LearningOutcome, AccessNeed, Requirement, Capability, Representation, PhysicalObjectType, ContentPackage, Service. Semantic validation uses vocabulary.json." .
+te:requires a rdf:Property ; rdfs:label "requires" ; rdfs:comment "Qualified relation predicate; application domain Platform, Programme, LearningExperience, Representation, PhysicalObjectType, Reader, ContentPackage, Service, Capability, Opportunity, Decision; range Requirement, Capability, RightsRecord, Review, Test, ContentPackage, Service, AccessNeed. Semantic validation uses vocabulary.json." .
+te:enables a rdf:Property ; rdfs:label "enables" ; rdfs:comment "Qualified relation predicate; application domain Capability, Service, Programme, ContentPackage, Principle, Reader, PhysicalObjectType, Representation; range Capability, Service, Opportunity, LearningExperience, Programme. Semantic validation uses vocabulary.json." .
+te:cites a rdf:Property ; rdfs:label "cites" ; rdfs:comment "Qualified relation predicate; application domain Claim; range EvidenceSource. Semantic validation uses vocabulary.json." .
+te:about a rdf:Property ; rdfs:label "about" ; rdfs:comment "Qualified relation predicate; application domain Claim; range Platform, Programme, Principle, Capability, LearningExperience, LearningOutcome, AccessNeed, Activity, Assessment, ScientificSource, CulturalSource, Representation, Transformation, RightsRecord, PhysicalObjectType, PhysicalInstance, FabricationProfile, FabricationRun, Component, Prototype, Identifier, Reader, ContentVariant, ContentPackage, InteractionEvent, Organisation, Actor, Site, Service, Opportunity, Requirement, Review, Evaluation, Test, Decision, Event, Relationship, Commitment, EvidenceSource, Claim. Semantic validation uses vocabulary.json." .
+te:contradicts a rdf:Property ; rdfs:label "contradicts" ; rdfs:comment "Qualified relation predicate; application domain Claim; range Claim. Semantic validation uses vocabulary.json." .
+te:qualifies a rdf:Property ; rdfs:label "qualifies" ; rdfs:comment "Qualified relation predicate; application domain Claim; range Claim. Semantic validation uses vocabulary.json." .
+te:supersedes a rdf:Property ; rdfs:label "supersedes" ; rdfs:comment "Qualified relation predicate; application domain Claim, Decision, Representation, ContentPackage, FabricationProfile; range Claim, Decision, Representation, ContentPackage, FabricationProfile. Semantic validation uses vocabulary.json." .
+te:consideredFor a rdf:Property ; rdfs:label "consideredFor" ; rdfs:comment "Qualified relation predicate; application domain Organisation, Actor, Opportunity, Relationship; range Opportunity, Programme, Service, Capability. Semantic validation uses vocabulary.json." .
+te:concerns a rdf:Property ; rdfs:label "concerns" ; rdfs:comment "Qualified relation predicate; application domain Commitment, Relationship, Event, Review, Decision; range Organisation, Actor, Programme, Prototype, Capability, Service, PhysicalObjectType, Opportunity, Representation, Site. Semantic validation uses vocabulary.json." .
+te:hasRights a rdf:Property ; rdfs:label "hasRights" ; rdfs:comment "Qualified relation predicate; application domain Representation, ScientificSource, CulturalSource, ContentVariant, ContentPackage, PhysicalObjectType; range RightsRecord. Semantic validation uses vocabulary.json." .
+te:deliveredAt a rdf:Property ; rdfs:label "deliveredAt" ; rdfs:comment "Qualified relation predicate; application domain Service, LearningExperience, Programme; range Site. Semantic validation uses vocabulary.json." .
+te:participatesIn a rdf:Property ; rdfs:label "participatesIn" ; rdfs:comment "Qualified relation predicate; application domain Actor, Organisation; range Relationship, Event, Programme, Service. Semantic validation uses vocabulary.json." .
+te:hasAssessment a rdf:Property ; rdfs:label "hasAssessment" ; rdfs:comment "Qualified relation predicate; application domain LearningExperience; range Assessment. Semantic validation uses vocabulary.json." .
+te:hasProfile a rdf:Property ; rdfs:label "hasProfile" ; rdfs:comment "Qualified relation predicate; application domain PhysicalObjectType; range FabricationProfile. Semantic validation uses vocabulary.json." .
+te:hasInstance a rdf:Property ; rdfs:label "hasInstance" ; rdfs:comment "Qualified relation predicate; application domain PhysicalObjectType; range PhysicalInstance. Semantic validation uses vocabulary.json." .
+te:precedes a rdf:Property ; rdfs:label "precedes" ; rdfs:comment "Qualified relation predicate; application domain Event, Prototype, Decision; range Event, Prototype, Decision. Semantic validation uses vocabulary.json." .
+te:subject a rdf:Property .
+te:predicate a rdf:Property .
+te:object a rdf:Property .
+te:citesSource a rdf:Property .
+te:status a rdf:Property .
+te:visibility a rdf:Property .
+te:note a rdf:Property .
+te:sourceUri a rdf:Property .
+te:statement a rdf:Property .
+te:eventTime a rdf:Property .
+te:recordedTime a rdf:Property .
+te:confidenceRationale a rdf:Property .
+te:reviewScope a rdf:Property .
+te:unresolvedQuestions a rdf:Property .
+te:verification a rdf:Property .
+te:accessedOn a rdf:Property .
+te:documentDate a rdf:Property .
+te:sha256 a rdf:Property .
+te:byteSize a rdf:Property .
+te:privacyClass a rdf:Property .
+
+te:dependsOn a rdf:Property ; rdfs:label "dependsOn" ; rdfs:comment "Qualified relation predicate; application domain Component; range Component. Semantic validation uses vocabulary.json." .
+
+te:emits a rdf:Property ; rdfs:label "emits" ; rdfs:comment "Qualified relation predicate; application domain Component; range InteractionEvent. Semantic validation uses vocabulary.json." .
+
+te:subscribesTo a rdf:Property ; rdfs:label "subscribesTo" ; rdfs:comment "Qualified relation predicate; application domain Component; range InteractionEvent. Semantic validation uses vocabulary.json." .
+
+te:hasExperiment a rdf:Property ; rdfs:label "hasExperiment" ; rdfs:comment "Qualified relation predicate; application domain Component, Prototype; range Test. Semantic validation uses vocabulary.json." .
+
+te:informs a rdf:Property ; rdfs:label "informs" ; rdfs:comment "Qualified relation predicate; application domain Component, Prototype, Test; range Capability, Requirement. Semantic validation uses vocabulary.json." .
+
+te:candidateReplacement a rdf:Property ; rdfs:label "candidateReplacement" ; rdfs:comment "Qualified relation predicate; application domain Component; range Component. Semantic validation uses vocabulary.json." .

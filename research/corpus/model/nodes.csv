@@ -1,0 +1,230 @@
+id,type,label,definition,status,visibility,source_ids
+PUB-01,EvidenceSource,Te Mahuki mentor and Tactile Education MVP,Public owner account,public_artifact,public,
+PUB-02,EvidenceSource,Tactile Sound,Public owner account,public_artifact,public,
+PUB-03,EvidenceSource,Tauranga HackJam,Public owner account,public_artifact,public,
+PUB-04,EvidenceSource,Newkind Festival second-generation prototype,Public owner account,public_artifact,public,
+PUB-05,EvidenceSource,"The Spinoff interview, 23 November 2016",Sponsored interview; owner-reported historical intent,public_artifact,public,
+PUB-06,EvidenceSource,Tactile Sound package.json,Software manifest; blob SHA 7401572f5b4719c3048c3ca525b803b6d21007df,public_artifact,public,
+PUB-07,EvidenceSource,Original crowdfunding campaign,Historical public project link,candidate,public,
+PUB-08,EvidenceSource,Original project page,Historical public project link,candidate,public,
+PUB-09,EvidenceSource,Hackaday project,Historical project link,candidate,public,
+PUB-10,EvidenceSource,Prototype documentary,Historical video; linked by public sources,candidate,public,
+PUB-11,EvidenceSource,HTX One-Handed Keyboard,Public repository,public_artifact,public,
+PUB-12,EvidenceSource,HTX licence declaration,MIT declaration for repository,public_artifact,public,
+PUB-13,EvidenceSource,NASA 3D Resources historical link,Candidate asset source,candidate,public,
+PUB-14,EvidenceSource,Zenodo record 60215,Candidate CMB asset reference,candidate,public,
+PUB-15,EvidenceSource,Zenodo record 247391,Candidate Earth asset reference,candidate,public,
+PUB-16,EvidenceSource,Scientific education DOI 10.1088/0143-0807/38/1/015601,Candidate research reference,candidate,public,
+PUB-17,EvidenceSource,Microsoft Project Zanzibar research,Candidate prior-art research,candidate,public,
+TE,Platform,Tactile Education,Broad accessibility-first educational service and digital manufacturing ecosystem.,documented_intent,public,PUB-01;PUB-05
+TA,Programme,Tactile Astronomy,Flagship astronomy demonstrator of Tactile Education.,documented_intent,public,PUB-01;PUB-05
+TS,Capability,Tactile Sound,Historical beacon-triggered audio engine concept and software manifest.,historical_report,public,PUB-02;PUB-06
+PROT-2,Prototype,Second-generation prototype,Reported ready for Newkind Festival in March 2017; performance unverified.,historical_report,public,PUB-04
+HACKJAM,Event,Tauranga HackJam,Owner-reported October 2016 co-design and development gathering.,historical_report,public,PUB-03
+NEWKIND,Event,Newkind Festival showcase,Owner-reported March 2017 showcase.,historical_report,public,PUB-04
+TE-MAHUKI,Event,Te Mahuki mentorship and MVP development,"Owner-reported mentor role and separate ongoing MVP development, not project admission or funding.",historical_report,public,PUB-01
+P-HUMAN,Principle,Human augmentation,Expand meaningful ways to interact with knowledge; not a cure or replacement of existing assistive methods.,documented_intent,public,PUB-05
+P-CODESIGN,Principle,Participatory design,Design with blind and low-vision participants; include them in development decisions.,documented_intent,public,PUB-05
+P-UNIVERSAL,Principle,Accessibility-first universal design,Begin with access requirements rather than retrofit visual interfaces.,documented_intent,public,PUB-05
+P-DISTRIBUTED,Principle,Distributed fabrication,Digital content and local manufacture reduce unnecessary physical distribution where appropriate.,documented_intent,public,PUB-01;PUB-05
+P-TEACHER,Principle,Teacher enablement,Share reusable learning resources and reduce duplicated preparation.,documented_intent,public,PUB-05
+P-OPEN,Principle,Open collaboration,Reusable resources and accessible contributor workflows; resolve rights per artefact.,documented_intent,public,PUB-05
+P-IMPACT,Principle,Impact-led sustainability,Publicly expressed impact-first ethos and possible kit/service value models.,documented_intent,public,PUB-05
+P-SCIENCE,Principle,Scientific and cultural integrity,"Distinguish measurements, representations, analogies and cultural knowledge; trace source and rights.",design_principle,public,
+P-OFFLINE,Principle,Offline and resilient access,Core learning should remain usable without network or optional AI.,design_principle,public,
+P-PRIVACY,Principle,Privacy and consent,Collect only necessary consented information; protect private evidence.,design_principle,public,
+P-LEARNING,Principle,Learning before technology,Select outcomes and compare simpler alternatives before hardware.,design_principle,public,
+CAP-CAPTURE,Capability,Volumetric / digital acquisition,"Preserve source datasets, object scans and provenance.",proposed,public,
+CAP-CATALOG,Capability,Museum-quality catalogue,"Versioned metadata, rights, discovery and source bindings.",proposed,public,
+CAP-TRANSFORM,Capability,Representation transformation,Pedagogical and tactile adaptations with reproducible derivation.,proposed,public,
+CAP-FAB,Capability,Distributed fabrication,"Profiles, local manufacture, QA and repair.",proposed,public,
+CAP-NARRATION,Capability,Accessible narration,Curated local audio/text and learner-controlled playback.,proposed,public,
+CAP-ID,Capability,Object identification,Intentional object selection with verified resource binding.,proposed,public,
+CAP-AI,Capability,Optional grounded AI,Source-bounded question assistance; optional and not the core.,proposed,public,
+CAP-LOCAL,Capability,Offline package execution,"Local manifest, curated content and fallback.",proposed,public,
+CAP-LOCALISE,Capability,Localisation,Language and modality variants with appropriate review.,proposed,public,
+CAP-ASSURE,Capability,Evidence and quality assurance,"Review and testing of scientific, cultural, learning and engineering claims.",proposed,public,
+CAP-COCREATE,Capability,Accessible development,Inclusive contributor tools and co-design decisions.,proposed,public,
+CAP-PACK,Capability,Packaging and delivery,"Accessible kits, distribution and replacement.",proposed,public,
+CAP-SUPPORT,Capability,Training and support,"Educator and maker onboarding, maintenance and feedback.",proposed,public,
+S-DMAAS,Service,Digital Manufacturing-as-a-Service,Proposed operationalisation of historical digital manufacturing-as-a-service positioning.,proposed,public,
+S-REGISTRY,Service,Resource repository,"Versioned content, representation and rights catalogue.",proposed,public,
+S-HUB,Service,Fabrication hub / fulfilment,Physical kit supply where local fabrication is unavailable.,proposed,public,
+S-TEACHER,Service,Educator support service,"Lesson selection, training and support.",proposed,public,
+S-GLAM,Service,GLAM exhibit service,Accessible exhibition and object interaction.,proposed,public,
+S-HOME,Service,Home learning service,Offline kit and accessible content.,proposed,public,
+S-EVAL,Service,Evaluation and feedback service,Consented evaluation and revision loop.,proposed,public,
+SITE-SCHOOL,Site,School / classroom,"Candidate delivery setting, not a confirmed deployment.",proposed,public,
+SITE-MUSEUM,Site,Museum / gallery,"Candidate delivery setting, not a confirmed deployment.",proposed,public,
+SITE-LIBRARY,Site,Library / educational resource centre,"Candidate delivery setting, not a confirmed deployment.",proposed,public,
+SITE-MAKER,Site,Local fabrication site,"Candidate delivery setting, not a confirmed deployment.",proposed,public,
+SITE-HOME,Site,Home,"Candidate delivery setting, not a confirmed deployment.",proposed,public,
+AN-ORIENT,AccessNeed,Nonvisual orientation,Identify reference orientation and object meaning without requiring sight.,proposed,public,
+AN-CONTROL,AccessNeed,Accessible controls,"Start, pause, stop, replay, volume and fallback.",proposed,public,
+AN-LANG,AccessNeed,Language and modality choice,Select appropriate language and interaction modality.,proposed,public,
+AN-OFFLINE,AccessNeed,Offline continuity,Access core content without network or account.,proposed,public,
+AN-DEV,AccessNeed,Accessible collaboration,Participate in research and development using appropriate assistive tools.,proposed,public,
+AN-FAB,AccessNeed,Accessible build and packaging,Independently navigate instructions and labelled parts where appropriate.,proposed,public,
+REQ-RIGHTS,Requirement,Resource-specific rights,Explicit rights and attribution before release.,proposed,public,
+REQ-SOURCE,Requirement,Scientific source provenance,"Source identity, representation type, transformations and uncertainty.",proposed,public,
+REQ-SAFETY,Requirement,Safety and durability,Age/context appropriate physical/electrical safety and inspection.,proposed,public,
+REQ-CO,Requirement,Participatory evaluation,Evidence from co-designers and appropriate educational stakeholders.,proposed,public,
+REQ-VERSION,Requirement,Version binding,"Identifiers, content, profile and review versions remain consistent.",proposed,public,
+REQ-PRIVACY,Requirement,Privacy and consent,"Minimum data, no mandatory recording, restricted participant records.",proposed,public,
+REQ-BASELINE,Requirement,Learning outcome and comparator,Assess a specific outcome relative to a meaningful alternative.,proposed,public,
+REQ-CULTURE,Requirement,Cultural authority and permission,Obtain appropriate community/custodian review and permission.,proposed,public,
+REQ-FAB,Requirement,Fabrication verification,Independent reproducibility and documented tolerances.,proposed,public,
+REQ-OPS,Requirement,Sustainable maintenance,"Training, repair, update, withdrawal and support capacity.",proposed,public,
+L-MOON,LearningExperience,Lunar surface,Candidate experience requiring co-design and review.,proposed,public,
+LO-MOON,LearningOutcome,Lunar surface outcome,Explain relative crater morphology and identify orientation.,proposed,public,
+L-PHASE,LearningExperience,Lunar phases,Candidate experience requiring co-design and review.,proposed,public,
+LO-PHASE,LearningOutcome,Lunar phases outcome,Explain phases as changing illumination geometry.,proposed,public,
+L-SCALE,LearningExperience,Planetary scale,Candidate experience requiring co-design and review.,proposed,public,
+LO-SCALE,LearningOutcome,Planetary scale outcome,Compare relative sizes and distances with explicit scale.,proposed,public,
+L-GRAV,LearningExperience,Gravity wells,Candidate experience requiring co-design and review.,proposed,public,
+LO-GRAV,LearningOutcome,Gravity wells outcome,Explain an analogy and its limitations.,proposed,public,
+L-ORBIT,LearningExperience,Planetary alignment / orbit,Candidate experience requiring co-design and review.,proposed,public,
+LO-ORBIT,LearningOutcome,Planetary alignment / orbit outcome,Explain relative positions and periodic motion.,proposed,public,
+L-CRAFT,LearningExperience,Spacecraft and mechanisms,Candidate experience requiring co-design and review.,proposed,public,
+LO-CRAFT,LearningOutcome,Spacecraft and mechanisms outcome,Describe functional subsystems and design trade-offs.,proposed,public,
+L-CMB,LearningExperience,Cosmic microwave background,Candidate experience requiring co-design and review.,proposed,public,
+LO-CMB,LearningOutcome,Cosmic microwave background outcome,"Interpret an encoded scientific pattern, not literal topography.",proposed,public,
+L-MATARIKI,LearningExperience,Matariki,Candidate experience requiring co-design and review.,proposed,public,
+LO-MATARIKI,LearningOutcome,Matariki outcome,Explore culturally governed astronomical knowledge with appropriate custodians.,proposed,public,
+SRC-LUNAR,ScientificSource,Candidate lunar elevation source,Select and verify authoritative dataset and rights before use.,candidate,public,
+SRC-CMB,ScientificSource,Candidate CMB data,Historical reference only; select authoritative version and rights.,candidate,public,
+SRC-CRAFT,ScientificSource,Candidate engineering model,Authoritative model and rights require verification.,candidate,public,
+SRC-MATARIKI,CulturalSource,Matariki cultural knowledge source,Identify authorised custodians and scope; no content presumed.,candidate,public,
+REP-MOON,Representation,Tactile lunar orientation and crater representation,Proposed derived representation; label scale and exaggeration.,proposed,public,
+REP-CMB,Representation,Encoded CMB representation,"Proposed tactile/sonified data encoding, not literal terrain.",proposed,public,
+REP-CRAFT,Representation,Spacecraft subsystem representation,Proposed simplified functional representation.,proposed,public,
+REP-MATARIKI,Representation,Culturally reviewed astronomy representation,"Candidate only, no content acquired or permission presumed.",proposed,public,
+TRANS-MOON,Transformation,Lunar tactile adaptation,"Record simplification, scale and relief exaggeration.",proposed,public,
+RIGHTS-MOON,RightsRecord,Lunar resource rights pending,No permission asserted until source version and terms reviewed.,candidate,public,
+OBJ-MOON,PhysicalObjectType,Lunar learning object design,Candidate physical object with orientation and content binding.,proposed,public,
+FP-MOON,FabricationProfile,Lunar object profile,"Candidate process parameters, material, QA and repair; not yet specified.",proposed,public,
+PK-MOON,ContentPackage,Lunar lesson package,Proposed versioned offline resource bundle.,proposed,public,
+CV-MOON,ContentVariant,Lunar accessible narration/text,"Candidate accessible content variant, not recorded or approved.",proposed,public,
+ID-MOON,Identifier,Object identifier binding,"Proposed intentional resource identification, technology undecided.",proposed,public,
+READER,Reader,Modular learning object reader,Proposed offline-first reader with accessible controls.,proposed,public,
+ACT-MOON,Activity,"Orient, compare and explain",Candidate learner activity comparing globe and detail.,proposed,public,
+ASSESS-MOON,Assessment,Accessible morphology explanation,Candidate outcome-linked assessment; not validated.,proposed,public,
+TEST-OFFLINE,Test,Offline essential content test,Proposed test; no physical run yet.,proposed,public,
+TEST-ID,Test,Unknown/stale object identity test,Proposed negative runtime test.,proposed,public,
+TEST-LEARN,Evaluation,Formative learning and usability evaluation,Proposed pilot; requires participant consent and comparison.,proposed,public,
+TEST-FAB,Test,Independent fabrication verification,Proposed QA check on representative tool/process.,proposed,public,
+D-OFFLINE,Decision,Offline core ADR candidate,Proposed design decision awaiting owner and reviewer acceptance.,proposed,public,
+O-01,Opportunity,Accessible astronomy lesson packs,"Core flagship; validate need, rights, costs and participant feedback.",candidate,public,
+O-02,Opportunity,Offline object-to-content reader,"Core technology; validate need, rights, costs and participant feedback.",candidate,public,
+O-03,Opportunity,Curated resource repository,"Core knowledge service; validate need, rights, costs and participant feedback.",candidate,public,
+O-04,Opportunity,Local fabrication and hub fulfilment,"Near adjacency; validate need, rights, costs and participant feedback.",candidate,public,
+O-05,Opportunity,GLAM tactile exhibition kits,"Near adjacency; validate need, rights, costs and participant feedback.",candidate,public,
+O-06,Opportunity,Educator and maker training,"Near adjacency; validate need, rights, costs and participant feedback.",candidate,public,
+O-07,Opportunity,Accessible development tools,"Near adjacency; validate need, rights, costs and participant feedback.",candidate,public,
+O-08,Opportunity,Astronomy mentorship and maker education,"Later candidate; validate need, rights, costs and participant feedback.",candidate,public,
+O-09,Opportunity,Digital museum and multimodal experience,"Later candidate; validate need, rights, costs and participant feedback.",candidate,public,
+O-10,Opportunity,Other science domains,"Later candidate; validate need, rights, costs and participant feedback.",candidate,public,
+O-11,Opportunity,Spatial orientation in buildings,"Exploration only; separate safety programme; validate need, rights, costs and participant feedback.",candidate,public,
+O-12,Opportunity,Tangible interfaces outside education,"Exploration only; validate need, rights, costs and participant feedback.",candidate,public,
+O-13,Opportunity,Multisensory art and immersive storytelling,"Later candidate; validate need, rights, costs and participant feedback.",candidate,public,
+O-14,Opportunity,International engineering and media collaboration,"Optional; no partner dependency; validate need, rights, costs and participant feedback.",candidate,public,
+ORG-HTX,Organisation,HTX Studio,Public engineering and media studio; potential collaborator only.,public_artifact,public,PUB-11;PUB-12
+C-P01,Claim,MVP positioning,The 2016 owner page describes Tactile Astronomy as the MVP under Tactile Education and describes distributed digital manufacturing services.,documented_intent,public,PUB-01
+C-P02,Claim,Mentor and MVP distinction,The public page describes a Te Mahuki mentorship role during August–December 2016 while steering the MVP; it does not establish incubator admission or funding for Tactile Education.,historical_report,public,PUB-01
+C-P03,Claim,Tactile Sound concept,The owner page describes a Raspberry Pi audio engine triggered by IoT beacons at the 2016 Open Source Open Society hackathon.,historical_report,public,PUB-02
+C-P04,Claim,Tactile Sound manifest,"The retrieved manifest declares Node.js entry server.js, resin.io context, bleacon dependency and ISC licence; the expected entry point was not retrieved in the earlier check.",public_artifact,public,PUB-06
+C-P05,Claim,HackJam,The public owner page reports a volunteer co-design and hacking gathering in Tauranga in October 2016.,historical_report,public,PUB-03
+C-P06,Claim,Second-generation showcase,The Newkind post reports a ready second-generation prototype and a March 2017 showcase.,historical_report,public,PUB-04
+C-P07,Claim,Teacher and co-design proposition,The 2016 interview states that teacher workflow and co-design with blind learners are central to the initiative.,documented_intent,public,PUB-05
+C-P08,Claim,HTX publication precedent,"The HTX repository contains public hardware, firmware, model and build documentation; its licence file declares MIT for that repository.",public_artifact,public,PUB-11;PUB-12
+C-P09,Claim,Accessible development and tangible interaction,"The 2016 interview reports work towards voice-enabled collaboration, object-triggered audio and a future AI interface.",historical_report,public,PUB-05
+PUB-18,EvidenceSource,Pinned Tactile Sound tree,Complete five-file tree returned by authenticated repository tree API; master ref resolves to pinned commit.,public_artifact,public,
+PUB-19,EvidenceSource,Tactile Sound commit history and latest commit,Five visible commits; latest 2016-09-02 commit description reports BLE code not working.,public_artifact,public,
+PUB-20,EvidenceSource,Historical BLE experiment source,"Blob ab5b6f963438f60d978cefb571f3c771979cff68; source inspected, not executed.",public_artifact,public,
+PUB-21,EvidenceSource,Historical deployment template,"Blob 491ac4f37970e435a0928efecd05ff2ef18dde02; source inspected, not built.",public_artifact,public,
+PUB-22,EvidenceSource,Historical setup instructions,Blob ef76dc047c855cc779ff340f23a8a45b90a30fea; read-only setup notes; no deployment access attempted.,public_artifact,public,
+PR-BLE-2016,Prototype,September 2016 repository BLE experiment,"Pinned repository artefact, not equivalent to a complete tangible reader or later prototypes.",observed_artifact,public,PUB-18;PUB-19;PUB-20
+C-P10,Claim,Pinned public source inventory,"The visible master tree at the inspected commit contains .gitignore, Dockerfile.template, Readme.org, bleacon.js and package.json; server.js, lockfile, tests, separate licence file and audio content are absent from this tree.",observed_artifact,public,PUB-18;PUB-19
+C-P11,Claim,BLE experiment not working at commit,"The final visible commit message records the Bluetooth beacon code as not working. The source advertises an iBeacon identifier, starts scanning and logs state and discoveries; it contains no content-resolution or audio-playback implementation.",observed_artifact,public,PUB-19;PUB-20
+C-P12,Claim,Historical build entry point mismatch,"The package start script expects absent server.js; the Docker template has an uncommented standalone sudo apt-get line rather than a Dockerfile instruction, and audio dependency installation is commented out. The pinned tree is not a reproducible working application as supplied.",observed_artifact,public,PUB-06;PUB-18;PUB-21
+C-P13,Claim,Deployment intent not deployment proof,"Readme.org records a Raspberry Pi/resin.io development workflow and a Git remote name differing from the inspected repository name. This is evidence of setup intent, not proof of a running device or an alternate repository.",public_artifact,public,PUB-22;PUB-21
+PUB-23,EvidenceSource,2017 pinned source tree,"Recursive tree: 51 blobs, complete; historical source preserved.",public_artifact,public,
+PUB-24,EvidenceSource,2017 commit history,19 visible linear commits; changed-file metadata retrieved for each.,public_artifact,public,
+PUB-25,EvidenceSource,Main runtime,Blob 9c3882ada6ad839cff748bcf1a102bdf31f670d2; thread coordinator and event handler.,public_artifact,public,
+PUB-26,EvidenceSource,EventHub,Blob 41c5ad8b39f1dea82c8d8db89842cd4342de4555.,public_artifact,public,
+PUB-27,EvidenceSource,NFC reader,Blob cdd141ae0b220c343ead93ebba5080ad6ff21bd4.,public_artifact,public,
+PUB-28,EvidenceSource,NFC thread,Blob f7d03aa432214c6ec54913c71cc2a6d9c44a2188.,public_artifact,public,
+PUB-29,EvidenceSource,NFC config,Blob c816f2a5052d3ad9b5c9f48c4644e9fd85cd15ab.,public_artifact,public,
+PUB-30,EvidenceSource,Audio thread,Blob 37f75881b7ed5293b6e324af11ec002708079b3b.,public_artifact,public,
+PUB-31,EvidenceSource,Audio file,Blob d6265dd1f45f0e61c61f70ba1dd4e698cba499e3.,public_artifact,public,
+PUB-32,EvidenceSource,Audio mixer,Blob 5191d88e7adb27a357afcd38dbc4ff31d197ff0b.,public_artifact,public,
+PUB-33,EvidenceSource,I/O thread,Blob e0346546c8e56f4ff2ea36d99ad68f16d38e53cb.,public_artifact,public,
+PUB-34,EvidenceSource,Output driver,Blob a77dadf27450160f811cedbb57af58bbb7f08a9d.,public_artifact,public,
+PUB-35,EvidenceSource,Legacy deployment template,Blob 4383ed5d899ee220ab7f2bcdb5adeab59791a15d; insecure legacy defaults; never deploy as-is.,public_artifact,public,
+PUB-36,EvidenceSource,Legacy startup,Blob 6494a20df9bdf768982e3365b015134036aea22b.,public_artifact,public,
+PUB-37,EvidenceSource,Legacy Python dependency list,Blob b18f7e35300c97d0b1eb2bce28834e4a0fcea63e.,public_artifact,public,
+PUB-38,EvidenceSource,Object/menu API sketch,"Blob a89f33b87feba20a07de1c0f50f32c6886bf4f44; informal design, not valid JSON/API.",public_artifact,public,
+PUB-39,EvidenceSource,Peripheral experiments,Scripts and audio file names inventoried; no execution.,public_artifact,public,
+PUB-40,EvidenceSource,First prototype commit,Commit describes first prototype; source snapshot differs from final head.,public_artifact,public,
+PUB-41,EvidenceSource,Before switch to periphery,Changed-file inventory and commit message; not proof of completed migration.,public_artifact,public,
+PUB-42,EvidenceSource,Example educational audio commit,File names only; content and rights unverified.,public_artifact,public,
+PUB-43,EvidenceSource,Generated libnfc binding,"Blob 7d64edcb7b9481c56c2c4390b3dbbe87d210f482; generated wrapper, inspected header/imports.",public_artifact,public,
+PUB-44,EvidenceSource,July API sketch commit,Changed-file inventory identifies API sketch.,public_artifact,public,
+PUB-45,EvidenceSource,July peripheral experiments commit,Changed-file inventory identifies GPIO/PWM tests.,public_artifact,public,
+PR-NFC-2017,Prototype,2017 Python NFC/audio prototype source,Pinned source contains event-driven implementation and experiments; actual hardware and runtime unverified.,observed_artifact,public,PUB-23;PUB-24;PUB-25;PUB-40
+SW-MAIN,Component,MainThread / input coordinator,Starts four threads; keyboard events and hardcoded UID-to-audio lookup.,observed_artifact,public,PUB-25
+SW-EVENT,Component,EventHub / EventMailbox,Timestamped namespace messages distributed via Python Queue; drain mailbox.,observed_artifact,public,PUB-26
+SW-NFCTHREAD,Component,NFCThread,"Reads tag, emits changed UID; catches exceptions inside loop.",observed_artifact,public,PUB-28
+SW-NFCREADER,Component,NFC reader,libnfc ISO14443A initiator selection/polling and hexadecimal UID extraction.,observed_artifact,public,PUB-27
+SW-NFCLIB,Component,Generated ctypes binding,ctypesgen wrapper around native libnfc headers.,observed_artifact,public,PUB-43
+HW-PN532,Component,PN532 NFC interface,Grove NFC PN532 configuration over Linux I2C; physical board not recovered.,observed_artifact,public,PUB-29
+SW-AUDIO,Component,AudioThread,Narration and system voices; handles play/pause/stop; fixed stereo 44.1 kHz ALSA output.,observed_artifact,public,PUB-30
+SW-FILE,Component,AudioFile,"SoundFile read/play/pause/stop, EOF rewinds.",observed_artifact,public,PUB-31
+SW-MIXER,Component,AudioMixer,Pads unequal frames and averages active voices using int16.,observed_artifact,public,PUB-32
+SW-IO,Component,IOThread,"Two timed output handlers, periodic processing.",observed_artifact,public,PUB-33
+SW-OUTPUT,Component,OutputIO,"MRAA GPIO output, expiry from event timestamp and duration.",observed_artifact,public,PUB-34
+HW-FEEDBACK,Component,Audible/vibration outputs,Logical GPIO outputs for beep and vibration; electrical design not established.,observed_artifact,public,PUB-33
+SW-INPUT,Component,evdev input path,"Linux keyboard events mapped to playback, pause, stop, beep and vibration.",observed_artifact,public,PUB-25
+SW-LOOKUP,Component,Hardcoded UID lookup,Two UIDs mapped to local test audio in final source; no deployed database.,observed_artifact,public,PUB-25
+SW-DEPLOY,Component,Resin Python 2.7 deployment,Template and startup script load I2C/audio kernel modules and launch runtime; legacy insecure defaults.,observed_artifact,public,PUB-35
+SW-API-SKETCH,Component,Object/menu API sketch,"GET /ntag/<id>/, metadata, submenu and authoring flow in informal text; not an implemented server.",observed_artifact,public,PUB-38
+SW-ALSA,Component,ALSA PCM,"Audio sink configured for stereo, 44.1 kHz, signed 16-bit.",observed_artifact,public,PUB-30
+SW-SOUNDFILE,Component,SoundFile / libsndfile,Decoding dependency for audio file reads.,observed_artifact,public,PUB-31
+SW-NUMPY,Component,NumPy mixer dependency,Array padding and mean.,observed_artifact,public,PUB-32
+SW-MRAA,Component,MRAA GPIO library,GPIO abstraction used by integrated runtime.,observed_artifact,public,PUB-34
+SW-PERIPHERY,Component,Python periphery experiment,"Separate GPIO, I2C ADC, PWM scripts; not linked into main runtime.",observed_artifact,public,PUB-39
+HW-LINUX,Component,Linux board interfaces,"I2C, evdev, ALSA and GPIO assumptions, exact as-built board revision unknown.",observed_artifact,public,PUB-36
+MEDIA-DEMO,Component,Historical audio inventory,"Audio files present by name, including astronomy examples and commercial music samples; rights and scientific content not certified.",observed_artifact,public,PUB-42
+EV-NFC-CHANGE,InteractionEvent,nfc.tagchange,uid field; no explicit removal event.,observed_artifact,public,PUB-28
+EV-NARR-PLAY,InteractionEvent,audio.narration.play,Optional path; local lookup or keyboard triggers.,observed_artifact,public,PUB-25
+EV-NARR-PAUSE,InteractionEvent,audio.narration.pause,Toggle pause; duration supplied by keyboard but ignored by audio handler.,observed_artifact,public,PUB-25
+EV-NARR-STOP,InteractionEvent,audio.narration.stop,Stop and rewind.,observed_artifact,public,PUB-25
+EV-SYS-PLAY,InteractionEvent,audio.system.play,Subscribed namespace; no integrated producer established.,observed_artifact,public,PUB-30
+EV-SYS-PAUSE,InteractionEvent,audio.system.pause,Subscribed namespace; no integrated producer established.,observed_artifact,public,PUB-30
+EV-SYS-STOP,InteractionEvent,audio.system.stop,Subscribed namespace; no integrated producer established.,observed_artifact,public,PUB-30
+EV-BEEP,InteractionEvent,io.beep,"duration, timed output; tag change and key trigger.",observed_artifact,public,PUB-25
+EV-VIB,InteractionEvent,io.vibration,"duration, timed output; keyboard path.",observed_artifact,public,PUB-25
+EXP-AUDIO,Test,Audio playback/mix experiments,Seven audio scripts; example files; no assertions of execution or passing tests.,observed_artifact,public,PUB-39
+EXP-NFC,Test,NFC MIFARE example,Manual libnfc experiment; not an automated test result.,observed_artifact,public,PUB-39
+EXP-IO,Test,GPIO/vibration experiment,Direct driver experiment; do not execute on unverified hardware.,observed_artifact,public,PUB-39
+EXP-PERI,Test,Peripheral button LED ADC PWM experiments,"Separate periphery scripts, including incomplete PWM sketch; no integrated implementation proof.",observed_artifact,public,PUB-39
+EXP-KEY,Test,Keyboard experiment,Curses and evdev interaction experiments; no accessibility validation.,observed_artifact,public,PUB-39
+NEW-READER-ADAPTER,Component,Replaceable reader adapter,Typed selection/removal/unknown events; deterministic simulator.,proposed,public,
+NEW-EVENT-CORE,Component,Typed event core,"Explicit immutable events, bounded queues, cancellation, supervision and monotonic timing.",proposed,public,
+NEW-PACKAGE-RESOLVER,Component,Versioned local resource resolver,No learner identifiers; unknown/stale state; integrity checks and fallback.,proposed,public,
+NEW-AUDIO,Component,Accessible audio playback,"Local licensed content, channel/rate normalisation, explicit controls, no network requirement.",proposed,public,
+NEW-IO,Component,Safe feedback adapter,"Bounded actuators, tactile controls, device abstraction and electrical sign-off.",proposed,public,
+NEW-REGISTRY,Component,Versioned registry and authoring,Schema-validated object and menu semantics; separate resource IDs from instance tags.,proposed,public,
+NEW-DEPLOY,Component,Reproducible secure deployment,"Supported runtime, pinned dependencies, least privilege, no legacy credentials.",proposed,public,
+C-P14,Claim,2017 source recovered,The 2017 repository is not empty: the pinned tree contains 51 blobs and the visible linear history has 19 commits.,observed_artifact,public,PUB-23;PUB-24
+C-P15,Claim,Event-driven prototype source,"Main, IO, NFC and audio threads communicate through named event mailboxes.",observed_artifact,public,PUB-25;PUB-26;PUB-28;PUB-30;PUB-33
+C-P16,Claim,NFC identifier pipeline,"libnfc PN532/I2C configuration, ISO14443A read and changed UID are visible in source.",observed_artifact,public,PUB-27;PUB-28;PUB-29;PUB-43
+C-P17,Claim,Local audio mapping,"Final source maps two UIDs to local test audio and emits narration play; the February first-prototype snapshot emitted a beep on tag change, without that mapping.",observed_artifact,public,PUB-25;PUB-40
+C-P18,Claim,Audio channels,"Separate narration and system voices, play/pause/stop handling and mixer are present; only narration has an integrated producer identified.",observed_artifact,public,PUB-25;PUB-30;PUB-31;PUB-32
+C-P19,Claim,Haptic and audible output,Timed GPIO beep and vibration output code exists; NFC tag changes emit beep while vibration is keyboard-triggered in the visible runtime.,observed_artifact,public,PUB-25;PUB-33;PUB-34
+C-P20,Claim,API sketch not deployed,July 2017 API file contains proposed object/menu fields and authoring flows; no valid JSON schema or implemented web service in visible tree.,observed_artifact,public,PUB-23;PUB-38;PUB-44
+C-P21,Claim,Peripheral migration remains separate,March commit is labelled before switch to periphery; July experiments exist while integrated runtime still imports MRAA.,observed_artifact,public,PUB-33;PUB-34;PUB-39;PUB-41;PUB-45
+C-P22,Claim,Legacy reproducibility blockers,"Runtime uses Python 2 idioms; legacy deployment has mismatched build variable, unpinned dependencies and insecure default root SSH configuration.",observed_artifact,public,PUB-25;PUB-26;PUB-35;PUB-37
+C-P23,Claim,Audio asset rights unresolved,"The tree includes example astronomy recordings and commercial music filenames; no audio was played or copied into the documentation, rights and scientific accuracy not established.",observed_artifact,public,PUB-23;PUB-42
+C-P24,Claim,Historical experiments not tests passed,Thirteen test-named scripts are manual experiments; no executed historical test result is established.,observed_artifact,public,PUB-23;PUB-39
+C-P25,Claim,Prototype lineage qualification,"2016 BLE experiment precedes the 2017 NFC/audio code. No direct software ancestry, mapping to numbered prototypes, PCB design, or Alexa integration is proven by the visible code.",observed_artifact,public,PUB-19;PUB-23;PUB-24;PUB-25

@@ -1,0 +1,34 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad=0.24, nodesep=0.40, ranksep=0.75, splines=polyline, fontname="DejaVu Sans", fontsize=19, labelloc=t, label="Tactile Education | proposed platform architecture", labeljust=l, outputorder=edgesfirst];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12", penwidth=1.3, color="#43576B", fontcolor="#152C3F"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#526775", fontcolor="#30485C", arrowsize=0.7, penwidth=1.2];
+purpose [label="Human potential\nthrough relationships + technology", fillcolor="#E9F0F9", color="#254A73", shape=box, style="rounded,filled"];
+codesign [label="Access needs, co-design\nlearning outcomes", fillcolor="#E9F0F9", color="#254A73", shape=box, style="rounded,filled"];
+source [label="Scientific / cultural sources\nrights + provenance", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+transform [label="Capture + representation\ntransformation", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+registry [label="Knowledge registry\nversioned resources", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+fabricate [label="Digital manufacturing\nprofiles + local QA", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+pack [label="Learning package\ncontent + assessment", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+deliver [label="Local fabrication / hub\nphysical or digital delivery", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+reader [label="Tangible objects + reader\nlocal deterministic interaction", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+ai [label="Optional grounded AI\nnot required for core", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+learn [label="Learner + educator\naccessible experience", fillcolor="#EEF1F4", color="#43576B", shape=box, style="rounded,filled"];
+review [label="Review + evaluation\nquality / rights / safety", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+purpose -> codesign;
+codesign -> source;
+source -> transform;
+transform -> registry;
+registry -> fabricate;
+registry -> pack;
+fabricate -> deliver;
+pack -> deliver;
+deliver -> reader;
+reader -> learn;
+pack -> ai;
+ai -> learn [label="optional", style=dashed, color="#9B5227"];
+learn -> review;
+review -> codesign [label="feedback", style=dashed, color="#196B68", constraint=false];
+review -> registry [label="revision / withdrawal", style=dashed, color="#196B68", constraint=false];
+{ rank=same; fabricate; pack; }
+{ rank=same; reader; ai; }
+}

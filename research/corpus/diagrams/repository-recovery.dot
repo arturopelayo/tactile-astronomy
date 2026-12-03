@@ -1,0 +1,10 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.35, ranksep=0.5, fontname="DejaVu Sans"]; node [shape=box, style="rounded,filled", fillcolor="#EFF5F8", color="#38647A", fontname="DejaVu Sans", fontsize=11, margin="0.17,0.12"]; edge [fontname="DejaVu Sans", fontsize=9, color="#536675"];
+tree [label="Pinned public repository
+2 September 2016",fillcolor="#D7E9F3"]; manifest [label="Package manifest
+server.js declared, absent"]; ble [label="BLE advertisement / scan / log
+Commit reports not working"]; build [label="Historical deployment template
+Static build blockers"]; other [label="Unrecovered later hardware, firmware,
+audio and content assets",fillcolor="#FFF0D9"]; next [label="Reproducible replacement candidate
+Independent testing required",fillcolor="#E1F1E9"]; tree -> manifest; tree -> ble; tree -> build; {rank=same;manifest;ble;build;} ble -> other [style=dashed,label="not equivalent"]; manifest -> next [style=dashed,label="reconstruct requirements"]; other -> next [style=dashed,label="recover and validate"];
+}

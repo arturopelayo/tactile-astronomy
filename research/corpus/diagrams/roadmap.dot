@@ -1,0 +1,27 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad=0.24, nodesep=0.40, ranksep=0.75, splines=polyline, fontname="DejaVu Sans", fontsize=19, labelloc=t, label="Development dependencies | evidence-led, parallel where safe", labeljust=l, outputorder=edgesfirst];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12", penwidth=1.3, color="#43576B", fontcolor="#152C3F"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#526775", fontcolor="#30485C", arrowsize=0.7, penwidth=1.2];
+r0 [label="R0 Historical recovery\nrights and gaps", fillcolor="#F1EBDF", color="#7D5731", shape=box, style="rounded,filled"];
+r1 [label="R1 Co-design + outcome\nchoose demonstrator", fillcolor="#E9F0F9", color="#254A73", shape=box, style="rounded,filled"];
+science [label="Scientific representation\n+ lesson content", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+hardware [label="Reader + local package\n+ fabrication profile", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+r2 [label="R2 Integrated\noffline prototype", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+r3 [label="R3 Formative pilot\nindependent checks", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+r4 [label="R4 Versioned pack\nQA and distribution", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+r5 [label="R5 Additional astronomy\n+ collaboration option", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+r6 [label="R6 Domain generalisation\nonly if evidence supports", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+rev [label="Revise or stop\nrecord decision", fillcolor="#FCEBED", color="#A13747", shape=box, style="rounded,filled"];
+r0 -> r1;
+r1 -> science;
+r1 -> hardware;
+science -> r2;
+hardware -> r2;
+r2 -> r3;
+r3 -> r4 [label="accept"];
+r3 -> rev [label="fail", color="#A13747", style=dashed];
+rev -> r1 [label="reframe", style=dashed, color="#196B68", constraint=false];
+r4 -> r5;
+r5 -> r6;
+{ rank=same; science; hardware; }
+}

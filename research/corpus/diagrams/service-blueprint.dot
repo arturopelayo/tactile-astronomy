@@ -1,0 +1,32 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad=0.24, nodesep=0.40, ranksep=0.75, splines=polyline, fontname="DejaVu Sans", fontsize=19, labelloc=t, label="Service blueprint | from learning need to repeatable use", labeljust=l, outputorder=edgesfirst];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.18,0.12", penwidth=1.3, color="#43576B", fontcolor="#152C3F"];
+edge [fontname="DejaVu Sans", fontsize=9, color="#526775", fontcolor="#30485C", arrowsize=0.7, penwidth=1.2];
+need [label="Learner + educator\nidentify learning need", fillcolor="#EEF1F4", color="#43576B", shape=box, style="rounded,filled"];
+discover [label="Discover approved\nresource and modality", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+prepare [label="Prepare accessible\nlesson + materials", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+obtain [label="Obtain / verify kit\nor download", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+orient [label="Orient and explore\nwith chosen modality", fillcolor="#EEF1F4", color="#43576B", shape=box, style="rounded,filled"];
+explain [label="Explain, assess,\nreflect and adapt", fillcolor="#EEF1F4", color="#43576B", shape=box, style="rounded,filled"];
+catalog [label="Catalogue + rights\nsource verification", fillcolor="#F2EDF9", color="#65488A", shape=box, style="rounded,filled"];
+design [label="Co-design + learning\ncontent and representation", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+make [label="Fabrication / packing\nQA and delivery", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+support [label="Training, maintenance,\nlocal fallback", fillcolor="#E7F3F2", color="#196B68", shape=box, style="rounded,filled"];
+feedback [label="Consent-based feedback\nrevision and support", fillcolor="#F9EEE6", color="#9B5227", shape=diamond, style="filled"];
+need -> discover;
+discover -> prepare;
+prepare -> obtain;
+obtain -> orient;
+orient -> explain;
+catalog -> discover [label="resource", style=dashed, color="#9B5227"];
+design -> prepare [label="lesson", style=dashed, color="#9B5227"];
+make -> obtain [label="verified kit", style=dashed, color="#9B5227"];
+support -> orient [label="support", style=dashed, color="#9B5227"];
+explain -> feedback;
+feedback -> design [label="improve", style=dashed, color="#196B68", constraint=false];
+feedback -> catalog [label="update", style=dashed, color="#196B68", constraint=false];
+{ rank=same; discover; catalog; }
+{ rank=same; prepare; design; }
+{ rank=same; obtain; make; }
+{ rank=same; orient; support; }
+}

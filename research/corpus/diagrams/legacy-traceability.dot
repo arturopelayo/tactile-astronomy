@@ -1,0 +1,24 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.32", ranksep="0.65", fontname="Arial", labelloc=t, fontsize=20, label="Educational needs → historical evidence → future acceptance"];
+node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, fillcolor="#e9f1f5", color="#50758a", margin="0.16,0.10"];
+edge [fontname="Arial", fontsize=10, color="#527483", arrowsize=0.7];
+access [label="Nonvisual selection and control"];
+learning [label="Scientific and learning outcomes"];
+offline [label="Offline continuity"];
+nfc [label="NFC / feedback / keyboard code"];
+api [label="Object/menu sketch + audio filenames"];
+files [label="Local file mapping"];
+t1 [label="Selection and control acceptance"];
+t2 [label="Scientific / rights / learning review"];
+t3 [label="Versioned offline package failure tests"];
+pilot [label="Co-designed pilot; not executed"];
+access -> nfc [label="historical evidence"];
+learning -> api [label="historical intent"];
+offline -> files [label="historical evidence"];
+nfc -> t1 [label="proposed"];
+api -> t2 [label="proposed"];
+files -> t3 [label="proposed"];
+t1 -> pilot [label="prerequisite"];
+t2 -> pilot [label="prerequisite"];
+t3 -> pilot [label="prerequisite"];
+}
